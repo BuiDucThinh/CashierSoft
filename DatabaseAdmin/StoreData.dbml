@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?><Database Name="Store" Class="StoreDataDataContext" xmlns="http://schemas.microsoft.com/linqtosql/dbml/2007">
+  <Connection Mode="AppSettings" ConnectionString="Data Source=DESKTOP-J96ODU1;Initial Catalog=Store;Integrated Security=True" SettingsObjectName="DatabaseAdmin.Properties.Settings" SettingsPropertyName="StoreConnectionString2" Provider="System.Data.SqlClient" />
+  <Table Name="dbo.GoodsList" Member="GoodsLists">
+    <Type Name="GoodsList">
+      <Column Name="GoodID" Type="System.String" DbType="VarChar(20) NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="GoodName" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="OnePrice" Type="System.Decimal" DbType="Decimal(12,0) NOT NULL" CanBeNull="false" />
+      <Column Name="AcquisitionCost" Type="System.Decimal" DbType="Decimal(12,0)" CanBeNull="true" />
+      <Column Name="ProfitMargin" Type="System.Decimal" DbType="Decimal(4,2) NOT NULL" CanBeNull="false" />
+      <Column Name="PackPrice" Type="System.Decimal" DbType="Decimal(12,0)" CanBeNull="true" />
+      <Column Name="Block1Number" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Block1Price" Type="System.Decimal" DbType="Decimal(12,0)" CanBeNull="true" />
+      <Column Name="Block2Number" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Block2Price" Type="System.Decimal" DbType="Decimal(12,0)" CanBeNull="true" />
+      <Column Name="Block3Number" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Block3Price" Type="System.Decimal" DbType="Decimal(12,0)" CanBeNull="true" />
+      <Column Name="Block4Number" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Block4Price" Type="System.Decimal" DbType="Decimal(12,0)" CanBeNull="true" />
+      <Column Name="Block5Number" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Block5Price" Type="System.Decimal" DbType="Decimal(12,0)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.SoldList" Member="SoldLists">
+    <Type Name="SoldList">
+      <Column Name="ID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="DateTime" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="BillNumber" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="GoodID" Type="System.String" DbType="VarChar(20) NOT NULL" CanBeNull="false" />
+      <Column Name="GoodName" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="Quantumn" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="Price" Type="System.Decimal" DbType="Decimal(12,0) NOT NULL" CanBeNull="false" />
+      <Column Name="Profit" Type="System.Decimal" DbType="Decimal(12,0) NOT NULL" CanBeNull="false" />
+    </Type>
+  </Table>
+</Database>

@@ -1,0 +1,91 @@
+F:\C#Practice\VisualStudio\Project\CashierSoft\DatabaseAdmin\bin\Debug\DatabaseAdmin.exe.config
+F:\C#Practice\VisualStudio\Project\CashierSoft\DatabaseAdmin\bin\Debug\DatabaseAdmin.exe
+F:\C#Practice\VisualStudio\Project\CashierSoft\DatabaseAdmin\bin\Debug\DatabaseAdmin.pdb
+F:\C#Practice\VisualStudio\Project\CashierSoft\DatabaseAdmin\obj\Debug\DatabaseAdmin.csprojResolveAssemblyReference.cache
+F:\C#Practice\VisualStudio\Project\CashierSoft\DatabaseAdmin\obj\Debug\MainWindow.baml
+F:\C#Practice\VisualStudio\Project\CashierSoft\DatabaseAdmin\obj\Debug\MainWindow.g.cs
+F:\C#Practice\VisualStudio\Project\CashierSoft\DatabaseAdmin\obj\Debug\App.g.cs
+F:\C#Practice\VisualStudio\Project\CashierSoft\DatabaseAdmin\obj\Debug\DatabaseAdmin_MarkupCompile.cache
+F:\C#Practice\VisualStudio\Project\CashierSoft\DatabaseAdmin\obj\Debug\DatabaseAdmin.g.resources
+F:\C#Practice\VisualStudio\Project\CashierSoft\DatabaseAdmin\obj\Debug\DatabaseAdmin.Properties.Resources.resources
+F:\C#Practice\VisualStudio\Project\CashierSoft\DatabaseAdmin\obj\Debug\DatabaseAdmin.csproj.GenerateResource.Cache
+F:\C#Practice\VisualStudio\Project\CashierSoft\DatabaseAdmin\obj\Debug\DatabaseAdmin.exe
+F:\C#Practice\VisualStudio\Project\CashierSoft\DatabaseAdmin\obj\Debug\DatabaseAdmin.pdb
+D:\VisualStudio\CashierSoft\DatabaseAdmin\bin\Debug\DatabaseAdmin.exe.config
+D:\VisualStudio\CashierSoft\DatabaseAdmin\bin\Debug\DatabaseAdmin.exe
+D:\VisualStudio\CashierSoft\DatabaseAdmin\bin\Debug\DatabaseAdmin.pdb
+D:\VisualStudio\CashierSoft\DatabaseAdmin\obj\Debug\DatabaseAdmin.csprojResolveAssemblyReference.cache
+D:\VisualStudio\CashierSoft\DatabaseAdmin\obj\Debug\MainWindow.baml
+D:\VisualStudio\CashierSoft\DatabaseAdmin\obj\Debug\MainWindow.g.cs
+D:\VisualStudio\CashierSoft\DatabaseAdmin\obj\Debug\App.g.cs
+D:\VisualStudio\CashierSoft\DatabaseAdmin\obj\Debug\DatabaseAdmin_MarkupCompile.cache
+D:\VisualStudio\CashierSoft\DatabaseAdmin\obj\Debug\DatabaseAdmin.g.resources
+D:\VisualStudio\CashierSoft\DatabaseAdmin\obj\Debug\DatabaseAdmin.Properties.Resources.resources
+D:\VisualStudio\CashierSoft\DatabaseAdmin\obj\Debug\DatabaseAdmin.csproj.GenerateResource.Cache
+D:\VisualStudio\CashierSoft\DatabaseAdmin\obj\Debug\DatabaseAdmin.exe
+D:\VisualStudio\CashierSoft\DatabaseAdmin\obj\Debug\DatabaseAdmin.pdb
+C:\Users\Tien Nghi\Downloads\New folder\CashierSoft\DatabaseAdmin\bin\Debug\DatabaseAdmin.exe.config
+C:\Users\Tien Nghi\Downloads\New folder\CashierSoft\DatabaseAdmin\bin\Debug\DatabaseAdmin.exe
+C:\Users\Tien Nghi\Downloads\New folder\CashierSoft\DatabaseAdmin\bin\Debug\DatabaseAdmin.pdb
+C:\Users\Tien Nghi\Downloads\New folder\CashierSoft\DatabaseAdmin\obj\Debug\DatabaseAdmin.csprojResolveAssemblyReference.cache
+C:\Users\Tien Nghi\Downloads\New folder\CashierSoft\DatabaseAdmin\obj\Debug\MainWindow.baml
+C:\Users\Tien Nghi\Downloads\New folder\CashierSoft\DatabaseAdmin\obj\Debug\MainWindow.g.cs
+C:\Users\Tien Nghi\Downloads\New folder\CashierSoft\DatabaseAdmin\obj\Debug\App.g.cs
+C:\Users\Tien Nghi\Downloads\New folder\CashierSoft\DatabaseAdmin\obj\Debug\DatabaseAdmin_MarkupCompile.cache
+C:\Users\Tien Nghi\Downloads\New folder\CashierSoft\DatabaseAdmin\obj\Debug\DatabaseAdmin.g.resources
+C:\Users\Tien Nghi\Downloads\New folder\CashierSoft\DatabaseAdmin\obj\Debug\DatabaseAdmin.Properties.Resources.resources
+C:\Users\Tien Nghi\Downloads\New folder\CashierSoft\DatabaseAdmin\obj\Debug\DatabaseAdmin.csproj.GenerateResource.Cache
+C:\Users\Tien Nghi\Downloads\New folder\CashierSoft\DatabaseAdmin\obj\Debug\DatabaseAdmin.exe
+C:\Users\Tien Nghi\Downloads\New folder\CashierSoft\DatabaseAdmin\obj\Debug\DatabaseAdmin.pdb
+C:\Users\Tien Nghi\Downloads\cashiersoft\CashierSoft\DatabaseAdmin\bin\Debug\DatabaseAdmin.exe.config
+C:\Users\Tien Nghi\Downloads\cashiersoft\CashierSoft\DatabaseAdmin\bin\Debug\DatabaseAdmin.exe
+C:\Users\Tien Nghi\Downloads\cashiersoft\CashierSoft\DatabaseAdmin\bin\Debug\DatabaseAdmin.pdb
+C:\Users\Tien Nghi\Downloads\cashiersoft\CashierSoft\DatabaseAdmin\obj\Debug\MainWindow.baml
+C:\Users\Tien Nghi\Downloads\cashiersoft\CashierSoft\DatabaseAdmin\obj\Debug\MainWindow.g.cs
+C:\Users\Tien Nghi\Downloads\cashiersoft\CashierSoft\DatabaseAdmin\obj\Debug\App.g.cs
+C:\Users\Tien Nghi\Downloads\cashiersoft\CashierSoft\DatabaseAdmin\obj\Debug\DatabaseAdmin_MarkupCompile.cache
+C:\Users\Tien Nghi\Downloads\cashiersoft\CashierSoft\DatabaseAdmin\obj\Debug\DatabaseAdmin.g.resources
+C:\Users\Tien Nghi\Downloads\cashiersoft\CashierSoft\DatabaseAdmin\obj\Debug\DatabaseAdmin.Properties.Resources.resources
+C:\Users\Tien Nghi\Downloads\cashiersoft\CashierSoft\DatabaseAdmin\obj\Debug\DatabaseAdmin.csproj.GenerateResource.Cache
+C:\Users\Tien Nghi\Downloads\cashiersoft\CashierSoft\DatabaseAdmin\obj\Debug\DatabaseAdmin.exe
+C:\Users\Tien Nghi\Downloads\cashiersoft\CashierSoft\DatabaseAdmin\obj\Debug\DatabaseAdmin.pdb
+C:\Users\Tien Nghi\Downloads\cashiersoft\CashierSoft\DatabaseAdmin\obj\Debug\DatabaseAdmin.csprojResolveAssemblyReference.cache
+E:\Store\Phan Mem Tinh Tien\CashierSoft191016\DatabaseAdmin\bin\Debug\DatabaseAdmin.exe.config
+E:\Store\Phan Mem Tinh Tien\CashierSoft191016\DatabaseAdmin\bin\Debug\DatabaseAdmin.exe
+E:\Store\Phan Mem Tinh Tien\CashierSoft191016\DatabaseAdmin\bin\Debug\DatabaseAdmin.pdb
+E:\Store\Phan Mem Tinh Tien\CashierSoft191016\DatabaseAdmin\obj\Debug\DatabaseAdmin.csprojResolveAssemblyReference.cache
+E:\Store\Phan Mem Tinh Tien\CashierSoft191016\DatabaseAdmin\obj\Debug\MainWindow.baml
+E:\Store\Phan Mem Tinh Tien\CashierSoft191016\DatabaseAdmin\obj\Debug\MainWindow.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoft191016\DatabaseAdmin\obj\Debug\App.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoft191016\DatabaseAdmin\obj\Debug\DatabaseAdmin_MarkupCompile.cache
+E:\Store\Phan Mem Tinh Tien\CashierSoft191016\DatabaseAdmin\obj\Debug\DatabaseAdmin.g.resources
+E:\Store\Phan Mem Tinh Tien\CashierSoft191016\DatabaseAdmin\obj\Debug\DatabaseAdmin.Properties.Resources.resources
+E:\Store\Phan Mem Tinh Tien\CashierSoft191016\DatabaseAdmin\obj\Debug\DatabaseAdmin.csproj.GenerateResource.Cache
+E:\Store\Phan Mem Tinh Tien\CashierSoft191016\DatabaseAdmin\obj\Debug\DatabaseAdmin.exe
+E:\Store\Phan Mem Tinh Tien\CashierSoft191016\DatabaseAdmin\obj\Debug\DatabaseAdmin.pdb
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop191016\DatabaseAdmin\bin\Debug\DatabaseAdmin.exe.config
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop191016\DatabaseAdmin\bin\Debug\DatabaseAdmin.exe
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop191016\DatabaseAdmin\bin\Debug\DatabaseAdmin.pdb
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop191016\DatabaseAdmin\obj\Debug\DatabaseAdmin.csprojResolveAssemblyReference.cache
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop191016\DatabaseAdmin\obj\Debug\MainWindow.baml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop191016\DatabaseAdmin\obj\Debug\MainWindow.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop191016\DatabaseAdmin\obj\Debug\App.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop191016\DatabaseAdmin\obj\Debug\DatabaseAdmin_MarkupCompile.cache
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop191016\DatabaseAdmin\obj\Debug\DatabaseAdmin.g.resources
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop191016\DatabaseAdmin\obj\Debug\DatabaseAdmin.Properties.Resources.resources
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop191016\DatabaseAdmin\obj\Debug\DatabaseAdmin.csproj.GenerateResource.Cache
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop191016\DatabaseAdmin\obj\Debug\DatabaseAdmin.exe
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop191016\DatabaseAdmin\obj\Debug\DatabaseAdmin.pdb
+D:\Another WorkSpace\CashierSoft\CashierSoftLaptopDec242016\DatabaseAdmin\bin\Debug\DatabaseAdmin.exe.config
+D:\Another WorkSpace\CashierSoft\CashierSoftLaptopDec242016\DatabaseAdmin\bin\Debug\DatabaseAdmin.exe
+D:\Another WorkSpace\CashierSoft\CashierSoftLaptopDec242016\DatabaseAdmin\bin\Debug\DatabaseAdmin.pdb
+D:\Another WorkSpace\CashierSoft\CashierSoftLaptopDec242016\DatabaseAdmin\obj\Debug\MainWindow.baml
+D:\Another WorkSpace\CashierSoft\CashierSoftLaptopDec242016\DatabaseAdmin\obj\Debug\MainWindow.g.cs
+D:\Another WorkSpace\CashierSoft\CashierSoftLaptopDec242016\DatabaseAdmin\obj\Debug\App.g.cs
+D:\Another WorkSpace\CashierSoft\CashierSoftLaptopDec242016\DatabaseAdmin\obj\Debug\DatabaseAdmin_MarkupCompile.cache
+D:\Another WorkSpace\CashierSoft\CashierSoftLaptopDec242016\DatabaseAdmin\obj\Debug\DatabaseAdmin.g.resources
+D:\Another WorkSpace\CashierSoft\CashierSoftLaptopDec242016\DatabaseAdmin\obj\Debug\DatabaseAdmin.Properties.Resources.resources
+D:\Another WorkSpace\CashierSoft\CashierSoftLaptopDec242016\DatabaseAdmin\obj\Debug\DatabaseAdmin.csproj.GenerateResource.Cache
+D:\Another WorkSpace\CashierSoft\CashierSoftLaptopDec242016\DatabaseAdmin\obj\Debug\DatabaseAdmin.exe
+D:\Another WorkSpace\CashierSoft\CashierSoftLaptopDec242016\DatabaseAdmin\obj\Debug\DatabaseAdmin.pdb
+D:\Another WorkSpace\CashierSoft\CashierSoftLaptopDec242016\DatabaseAdmin\obj\Debug\DatabaseAdmin.csprojResolveAssemblyReference.cache

@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 14
+VisualStudioVersion = 14.0.25420.1
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CashierSoft", "CashierSoft\CashierSoft.csproj", "{28FA5C82-CC8D-4118-9943-E1ED3CBF0996}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DatabaseAdmin", "DatabaseAdmin\DatabaseAdmin.csproj", "{94769F13-9A71-47A6-9301-E6D4896CAEE4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		CD_ROM|Any CPU = CD_ROM|Any CPU
+		Debug|Any CPU = Debug|Any CPU
+		DVD-5|Any CPU = DVD-5|Any CPU
+		Release|Any CPU = Release|Any CPU
+		SingleImage|Any CPU = SingleImage|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{28FA5C82-CC8D-4118-9943-E1ED3CBF0996}.CD_ROM|Any CPU.ActiveCfg = Release|Any CPU
+		{28FA5C82-CC8D-4118-9943-E1ED3CBF0996}.CD_ROM|Any CPU.Build.0 = Release|Any CPU
+		{28FA5C82-CC8D-4118-9943-E1ED3CBF0996}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{28FA5C82-CC8D-4118-9943-E1ED3CBF0996}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{28FA5C82-CC8D-4118-9943-E1ED3CBF0996}.DVD-5|Any CPU.ActiveCfg = Debug|Any CPU
+		{28FA5C82-CC8D-4118-9943-E1ED3CBF0996}.DVD-5|Any CPU.Build.0 = Debug|Any CPU
+		{28FA5C82-CC8D-4118-9943-E1ED3CBF0996}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{28FA5C82-CC8D-4118-9943-E1ED3CBF0996}.Release|Any CPU.Build.0 = Release|Any CPU
+		{28FA5C82-CC8D-4118-9943-E1ED3CBF0996}.SingleImage|Any CPU.ActiveCfg = Release|Any CPU
+		{28FA5C82-CC8D-4118-9943-E1ED3CBF0996}.SingleImage|Any CPU.Build.0 = Release|Any CPU
+		{94769F13-9A71-47A6-9301-E6D4896CAEE4}.CD_ROM|Any CPU.ActiveCfg = Release|Any CPU
+		{94769F13-9A71-47A6-9301-E6D4896CAEE4}.CD_ROM|Any CPU.Build.0 = Release|Any CPU
+		{94769F13-9A71-47A6-9301-E6D4896CAEE4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{94769F13-9A71-47A6-9301-E6D4896CAEE4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{94769F13-9A71-47A6-9301-E6D4896CAEE4}.DVD-5|Any CPU.ActiveCfg = Debug|Any CPU
+		{94769F13-9A71-47A6-9301-E6D4896CAEE4}.DVD-5|Any CPU.Build.0 = Debug|Any CPU
+		{94769F13-9A71-47A6-9301-E6D4896CAEE4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{94769F13-9A71-47A6-9301-E6D4896CAEE4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{94769F13-9A71-47A6-9301-E6D4896CAEE4}.SingleImage|Any CPU.ActiveCfg = Release|Any CPU
+		{94769F13-9A71-47A6-9301-E6D4896CAEE4}.SingleImage|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

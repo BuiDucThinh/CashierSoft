@@ -1,0 +1,34 @@
+﻿<Window x:Class="CashierSoft.UpdateGood"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Sửa Thông Tin Hàng" Height="700" Width="1300"
+        FocusManager.FocusedElement="{Binding ElementName=KeyWord_TextBox}"
+        WindowStartupLocation="CenterScreen" >
+    <Grid>
+        <Label Content="Từ Khoá Tìm Kiếm :" HorizontalAlignment="Left" Height="28" Margin="39,10,0,0" VerticalAlignment="Top" Width="123"/>
+        <TextBox x:Name="KeyWord_TextBox" HorizontalAlignment="Left" Height="28" Margin="167,10,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="159" TextChanged="KeyWord_TextChange"/>
+        <DataGrid FontWeight="Bold" Validation.ErrorTemplate="{x:Null}" x:Name="GoodList_DataGrid" Height="554" Margin="39,55,39,0" VerticalAlignment="Top" AutoGenerateColumns="False" CellEditEnding="GoodList_DG_CellEditEnding">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Mã Hàng" Binding="{Binding Path= GoodID}"/>
+                <DataGridTextColumn Header="Tên Hàng" Binding="{Binding Path= GoodName}"/>
+                <DataGridTextColumn Header="Giá Bán" Binding="{Binding Path= OnePrice}"/>
+                <DataGridTextColumn Header="Giá Nhập" Binding="{Binding Path= AcquisitionCost}"/>
+                <DataGridTextColumn Header="TSLN %" Binding="{Binding Path= ProfitMargin}"/>
+                <DataGridTextColumn Header="Giá Bao Bì" Binding="{Binding Path= PackPrice}"/>
+                <DataGridTextColumn Header="SL N 1" Binding="{Binding Path= Block1Number}"/>
+                <DataGridTextColumn Header="Giá 1" Binding="{Binding Path= Block1Price}"/>
+                <DataGridTextColumn Header="SL N 2" Binding="{Binding Path= Block2Number}"/>
+                <DataGridTextColumn Header="Giá 2" Binding="{Binding Path= Block2Price}"/>
+                <DataGridTextColumn Header="SL N 3" Binding="{Binding Path= Block3Number}"/>
+                <DataGridTextColumn Header="Giá 3" Binding="{Binding Path= Block3Price}"/>
+                <DataGridTextColumn Header="SL N 4" Binding="{Binding Path= Block4Number}"/>
+                <DataGridTextColumn Header="Giá 4" Binding="{Binding Path= Block4Price}"/>
+                <DataGridTextColumn Header="SL N 5" Binding="{Binding Path= Block5Number}"/>
+                <DataGridTextColumn Header="Giá 5" Binding="{Binding Path= Block5Price}"/>
+            </DataGrid.Columns>
+        </DataGrid>
+        <Button x:Name="Save_Button" Content="Lưu" HorizontalAlignment="Left" Height="24" Margin="39,628,0,0" VerticalAlignment="Top" Width="123" Click="SaveButton_Click"/>
+        <Button x:Name="Cancel_Button" Content="Huỷ" HorizontalAlignment="Left" Height="24" Margin="233,628,0,0" VerticalAlignment="Top" Width="123" Click="CancelButton_Click"/>
+
+    </Grid>
+</Window>

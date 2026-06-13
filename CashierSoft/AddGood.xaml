@@ -1,0 +1,52 @@
+﻿<Window x:Class="CashierSoft.AddGood"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Thêm Hàng Hoá" Height="700" Width="377.164"
+        VerticalAlignment="Center" WindowStartupLocation="CenterScreen"
+        FocusManager.FocusedElement="{Binding ElementName=ID_TextBox}"
+        >
+    <Grid>
+        <Label Content="Mã Vạch" HorizontalAlignment="Left" Height="28" Margin="10,23,0,0" VerticalAlignment="Top" Width="77"/>
+        <TextBox x:Name="ID_TextBox" HorizontalAlignment="Left" Height="28" Margin="175,23,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="167" PreviewTextInput="IDTB_PreviewTextInput"/>
+        <Label Content="Tên Hàng" HorizontalAlignment="Left" Height="28" Margin="10,56,0,0" VerticalAlignment="Top" Width="77"/>
+        <TextBox x:Name="Name_TextBox" HorizontalAlignment="Left" Height="28" Margin="175,56,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="167"/>
+        <Label Content="Giá Bán" HorizontalAlignment="Left" Height="28" Margin="10,89,0,0" VerticalAlignment="Top" Width="77"/>
+        <TextBox x:Name="OnePrice_TextBox" HorizontalAlignment="Left" Height="28" Margin="175,89,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="167" PreviewTextInput="OPTB_PreviewTextInput"/>
+        <Label Content="Giá Nhập" HorizontalAlignment="Left" Height="28" Margin="10,122,0,0" VerticalAlignment="Top" Width="77"/>
+        <TextBox x:Name="AcquisitionCost_TextBox" HorizontalAlignment="Left" Height="28" Margin="175,122,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="167" PreviewTextInput="ACTBTB_PreviewTextInput"/>
+        <Label Content="Tỷ suất lợi nhuận (%)" HorizontalAlignment="Left" Height="28" Margin="10,155,0,0" VerticalAlignment="Top" Width="133"/>
+        <TextBox x:Name="ProfitMargin_TextBox" HorizontalAlignment="Left" Height="28" Margin="175,155,0,0" TextWrapping="Wrap"  Text="10" VerticalAlignment="Top" Width="167" PreviewTextInput="PMTBTB_PreviewTextInput"/>
+        <Label Content="Giá Bao Bì" HorizontalAlignment="Left" Height="28" Margin="10,188,0,0" VerticalAlignment="Top" Width="77"/>
+        <TextBox x:Name="PackPrice_TextBox" HorizontalAlignment="Left" Height="28" Margin="175,188,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="167" PreviewTextInput="PPTB_PreviewTextInput"/>
+
+        <Label Content="Số Lượng Ngưỡng 1" HorizontalAlignment="Left" Height="28" Margin="10,231,0,0" VerticalAlignment="Top" Width="120"/>
+        <TextBox x:Name="Block1Number_TextBox" HorizontalAlignment="Left" Height="28" Margin="175,231,0,0" TextWrapping="Wrap" Text="5" VerticalAlignment="Top" Width="167" PreviewTextInput="B1NTB_PreviewTextInput"/>
+        <Label Content="Giá Ngưỡng 1" HorizontalAlignment="Left" Height="28" Margin="10,264,0,0" VerticalAlignment="Top" Width="89"/>
+        <TextBox x:Name="Block1Price_TextBox" HorizontalAlignment="Left" Height="28" Margin="175,264,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="167" PreviewTextInput="B1PTB_PreviewTextInput"/>
+
+        <Label Content="Số Lượng Ngưỡng 2" HorizontalAlignment="Left" Height="28" Margin="10,307,0,0" VerticalAlignment="Top" Width="120"/>
+        <TextBox x:Name="Block2Number_TextBox" HorizontalAlignment="Left" Height="28" Margin="175,307,0,0" TextWrapping="Wrap" Text="10" VerticalAlignment="Top" Width="167" PreviewTextInput="B2NTB_PreviewTextInput"/>
+        <Label Content="Giá Ngưỡng 2" HorizontalAlignment="Left" Height="28" Margin="10,340,0,0" VerticalAlignment="Top" Width="89"/>
+        <TextBox x:Name="Block2Price_TextBox" HorizontalAlignment="Left" Height="28" Margin="175,340,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="167" PreviewTextInput="B2PTB_PreviewTextInput"/>
+
+        <Label Content="Số Lượng Ngưỡng 3" HorizontalAlignment="Left" Height="28" Margin="10,383,0,0" VerticalAlignment="Top" Width="120"/>
+        <TextBox x:Name="Block3Number_TextBox" HorizontalAlignment="Left" Height="28" Margin="175,383,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="167" PreviewTextInput="B3NTBTB_PreviewTextInput"/>
+        <Label Content="Giá Ngưỡng 3" HorizontalAlignment="Left" Height="28" Margin="10,416,0,0" VerticalAlignment="Top" Width="89"/>
+        <TextBox x:Name="Block3Price_TextBox" HorizontalAlignment="Left" Height="28" Margin="175,416,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="167" PreviewTextInput="B3PTB_PreviewTextInput"/>
+
+        <Label Content="Số Lượng Ngưỡng 4" HorizontalAlignment="Left" Height="28" Margin="10,459,0,0" VerticalAlignment="Top" Width="120"/>
+        <TextBox x:Name="Block4Number_TextBox" HorizontalAlignment="Left" Height="28" Margin="175,459,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="167" PreviewTextInput="B4NTBTB_PreviewTextInput"/>
+        <Label Content="Giá Ngưỡng 4" HorizontalAlignment="Left" Height="28" Margin="10,492,0,0" VerticalAlignment="Top" Width="89"/>
+        <TextBox x:Name="Block4Price_TextBox" HorizontalAlignment="Left" Height="28" Margin="175,492,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="167" PreviewTextInput="B4PTBTB_PreviewTextInput"/>
+
+        <Label Content="Số Lượng Ngưỡng 5" HorizontalAlignment="Left" Height="28" Margin="10,535,0,0" VerticalAlignment="Top" Width="120"/>
+        <TextBox x:Name="Block5Number_TextBox" HorizontalAlignment="Left" Height="28" Margin="175,535,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="167" PreviewTextInput="B5NTBTB_PreviewTextInput"/>
+        <Label Content="Giá Ngưỡng 5" HorizontalAlignment="Left" Height="28" Margin="10,568,0,0" VerticalAlignment="Top" Width="89"/>
+        <TextBox x:Name="Block5Price_TextBox" HorizontalAlignment="Left" Height="28" Margin="175,568,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="167" PreviewTextInput="B5PTB_PreviewTextInput"/>
+
+
+        <Button x:Name="Add_Button" Content="Thêm" Height="30" Margin="10,620,227,0" VerticalAlignment="Top" Click="AddButton_Click"/>
+        <Button x:Name="Cancel_Button" Content="Huỷ Bỏ" Height="30" Margin="227,620,10,0" VerticalAlignment="Top" Click="CancelButton_Click"/>
+
+    </Grid>
+</Window>

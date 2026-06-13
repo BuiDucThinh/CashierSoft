@@ -1,0 +1,64 @@
+﻿<Window x:Class="CashierSoft.StatisticalWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Thống Kê Số Lượng Hàng Bán Ra" Height="700" Width="1300"
+        FocusManager.FocusedElement="{Binding ElementName=KeyWord_TextBox}"
+        WindowStartupLocation="CenterScreen" >
+    <Grid>
+        <DatePicker Height="28" HorizontalAlignment="Left"  Margin="970,10,0,0" Name="DatePicker1" VerticalAlignment="Top" Width="158" SelectedDateChanged="SeDaCh_DatePicker1" />
+
+        <Label Content="Mã Hàng Muốn Xem Lịch Sử Giao Dịch:" HorizontalAlignment="Left" Height="28" Margin="39,10,0,0" VerticalAlignment="Top" Width="253"/>
+        <TextBox x:Name="KeyWord_TextBox" HorizontalAlignment="Left" Height="28" Margin="350,10,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="159" TextChanged="KeyWord_TextChange"/>
+        <DataGrid FontWeight="Bold" Validation.ErrorTemplate="{x:Null}" x:Name="SoldList_DataGrid" Height="554" Margin="39,55,668,0" VerticalAlignment="Top" AutoGenerateColumns="False">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Mã Hàng" Binding="{Binding Path= GoodID}"/>
+                <DataGridTextColumn Header="Tên Hàng" Binding="{Binding Path= GoodName}"/>
+                <DataGridTextColumn Header="Doanh Thu" Binding="{Binding Path= Price}"/>
+                <DataGridTextColumn Header="Ngày - giờ" Binding="{Binding Path= DateTime}">
+                    <DataGridTextColumn.ElementStyle>
+                        <Style TargetType="{x:Type TextBlock}">
+                            <Setter Property="HorizontalAlignment" Value="Right"/>
+                        </Style>
+                    </DataGridTextColumn.ElementStyle>
+                </DataGridTextColumn>
+                <DataGridTextColumn Header="Số lượng" Binding="{Binding Path= Quantumn}">
+                    <DataGridTextColumn.ElementStyle>
+                        <Style TargetType="{x:Type TextBlock}">
+                            <Setter Property="HorizontalAlignment" Value="Right"/>
+                        </Style>
+                    </DataGridTextColumn.ElementStyle>
+                </DataGridTextColumn>
+
+            </DataGrid.Columns>
+        </DataGrid>
+        <Label Content="Chọn Ngày Muốn Xem Lịch Sử Giao Dịch :" HorizontalAlignment="Left" Height="28" Margin="657,10,0,0" VerticalAlignment="Top" Width="239"/>
+        <DataGrid FontWeight="Bold" Validation.ErrorTemplate="{x:Null}" x:Name="SoldList_ByDate_DataGrid" Height="554" Margin="655,55,52,0" VerticalAlignment="Top" AutoGenerateColumns="False">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Ngày - Giờ" Binding="{Binding DateTime}">
+                    <DataGridTextColumn.ElementStyle>
+                        <Style TargetType="{x:Type TextBlock}">
+                            <Setter Property="HorizontalAlignment" Value="Right"/>
+                        </Style>
+                    </DataGridTextColumn.ElementStyle>
+                </DataGridTextColumn>
+                <DataGridTextColumn Header="Số Hoá Đơn" Binding="{Binding BillNumber}"/>
+                <DataGridTextColumn Header="Tên Hàng" Binding="{Binding GoodName}"/>
+                <DataGridTextColumn Header="Số Lượng" Binding="{Binding Quantumn}">
+                    <DataGridTextColumn.ElementStyle>
+                        <Style TargetType="{x:Type TextBlock}">
+                            <Setter Property="HorizontalAlignment" Value="Right"/>
+                        </Style>
+                    </DataGridTextColumn.ElementStyle>
+                </DataGridTextColumn>
+                <DataGridTextColumn Header="Doanh Thu" Binding="{Binding Price}">
+                    <DataGridTextColumn.ElementStyle>
+                        <Style TargetType="{x:Type TextBlock}">
+                            <Setter Property="HorizontalAlignment" Value="Right"/>
+                        </Style>
+                    </DataGridTextColumn.ElementStyle>
+                </DataGridTextColumn>
+
+            </DataGrid.Columns>
+        </DataGrid>
+    </Grid>
+</Window>

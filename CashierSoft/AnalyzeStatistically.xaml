@@ -1,0 +1,321 @@
+﻿<Window x:Class="CashierSoft.AnalyzeStatistically"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:b="clr-namespace:CashierSoft.Shapes"
+        Title="Thống Kê" Height="700" Width="1215"
+        ResizeMode="NoResize" WindowStartupLocation="CenterScreen" Foreground="WhiteSmoke" Background="AliceBlue"
+         >
+    <Grid>
+        <Rectangle Stroke="RoyalBlue" StrokeThickness="3" Margin="27,269,27,10"/>
+        <Rectangle Stroke="RoyalBlue" StrokeThickness="3" Height="251" Margin="27,10,27,0" VerticalAlignment="Top"/>
+        <Rectangle Stroke="RoyalBlue" StrokeThickness="3" Height="251" Margin="604,10,27,0" VerticalAlignment="Top"/>
+        <Label Content="Doanh Thu:" FontSize="20" FontWeight="Bold" HorizontalAlignment="Left" Margin="298,55,0,0" VerticalAlignment="Top" Width="122"/>
+        <Label Name="RevenueLabel" Content="20.000.000 đ" Foreground="Red" FontSize="20" FontWeight="Bold" HorizontalContentAlignment="Right" HorizontalAlignment="Left" Margin="420,55,0,0" VerticalAlignment="Top" Width="158"/>
+        <Label Content="Lợi Nhuận:" FontSize="20" FontWeight="Bold" HorizontalAlignment="Left" Margin="299,112,0,0" VerticalAlignment="Top" Width="117"/>
+        <Label Name="ProfitLabel" Content="2.000.000 đ" Foreground="Red" FontSize="20" FontWeight="Bold" HorizontalContentAlignment="Right" HorizontalAlignment="Left" Margin="420,112,0,0" VerticalAlignment="Top" Width="158"/>
+
+        <b:PiePiece x:Name="FundsPiece" CentreX="162" CentreY="140" RotationAngle="10" WedgeAngle="350" Radius="95" InnerRadius="23" Fill="RoyalBlue" Margin="0,-8,0,8"  />
+        <b:PiePiece x:Name="ProfitPiece" CentreX="162" CentreY="140" RotationAngle="0" WedgeAngle="10" Radius="95" InnerRadius="23" Fill="Red" Margin="0,-8,0,8"  />
+
+        <Label Name="PercentLabel" Foreground="Red" FontFamily="Roboto" FontSize="20" FontWeight="Bold" Content="45.56%" HorizontalContentAlignment="Right" HorizontalAlignment="Left" Margin="498,178,0,0" VerticalAlignment="Top" Width="80" Height="33" />
+        <Label Name="PieChartName" FontFamily="Roboto" FontSize="15" FontStyle="Oblique" Content="Biểu đồ: Lợi nhuận trên doanh thu." HorizontalAlignment="Left" Margin="43,232,0,0" VerticalAlignment="Top" Width="264" Height="28" RenderTransformOrigin="0.01,5.397" />
+
+
+        <Label x:Name="PercentLabel_Copy" FontFamily="Roboto" FontSize="20" FontWeight="Bold" Content="Tỷ Suất Lợi Nhuận:" HorizontalAlignment="Left" Margin="298,178,0,0" VerticalAlignment="Top" Width="188" Height="34" />
+        <Label x:Name="PieChartName_Copy" FontFamily="Roboto" FontSize="15" FontStyle="Oblique" Content="Biểu đồ: Doanh thu theo giờ." HorizontalAlignment="Left" Margin="503,621,0,0" VerticalAlignment="Top" Width="264" Height="28" RenderTransformOrigin="0.01,5.397" />
+
+        <!-- before 7 hour -->
+        <b:Column x:Name="Before7Hour" LeftX="200" LeftY="550" _Height="250" _Width="20" Fill="RoyalBlue" 
+               Margin="-87,44,86,-43"  ></b:Column>
+        <Label Name="Before7HourLabel" FontSize="15" Foreground="RoyalBlue" FontWeight="Black" Width="66" Content="←6giờ.." 
+               Margin="83,594,0,37" HorizontalAlignment="Left" VerticalContentAlignment="Top" HorizontalContentAlignment="Center" />
+        <Label x:Name="Before7HourValue"   FontSize="12" Foreground="Red" FontWeight="Black" Width="88" Content="20.000.000 đ" HorizontalAlignment="Left" VerticalContentAlignment="Top" HorizontalContentAlignment="Right" 
+               Margin="81,305,0,324" RenderTransformOrigin="0.5,0.5">
+            <Label.RenderTransform>
+                <TransformGroup>
+                    <ScaleTransform/>
+                    <SkewTransform/>
+                    <RotateTransform Angle="-90"/>
+                    <TranslateTransform/>
+                </TransformGroup>
+            </Label.RenderTransform>
+        </Label>
+
+        <!-- 7 hour -->
+        <b:Column x:Name="_7Hour" LeftX="200" LeftY="550" _Height="100" _Width="20" Fill="RoyalBlue" 
+        	Margin="-27,44,36,-43"  />
+        <Label x:Name="_7HourLabel" FontSize="15" Foreground="RoyalBlue" FontWeight="Black" Width="59" Content="7giờ" 
+        	Margin="150,594,0,37" HorizontalAlignment="Left" VerticalContentAlignment="Top" HorizontalContentAlignment="Center" />
+        <Label x:Name="_7HourValue"   FontSize="12" Foreground="Red" FontWeight="Black" Width="88" Content="20.000.000 đ" HorizontalAlignment="Left" VerticalContentAlignment="Top" HorizontalContentAlignment="Right" 
+        	Margin="141,305,0,324" RenderTransformOrigin="0.5,0.5">
+            <Label.RenderTransform>
+                <TransformGroup>
+                    <ScaleTransform/>
+                    <SkewTransform/>
+                    <RotateTransform Angle="-90"/>
+                    <TranslateTransform/>
+                </TransformGroup>
+            </Label.RenderTransform>
+        </Label>
+
+        <!-- 8 hour -->
+        <b:Column x:Name="_8Hour" LeftX="200" LeftY="550" _Height="100" _Width="20" Fill="RoyalBlue" 
+        	Margin="33,44,-16,-43"  />
+        <Label x:Name="_8HourLabel" FontSize="15" Foreground="RoyalBlue" FontWeight="Black" Width="59" Content="8giờ" 
+        	Margin="210,594,0,37" HorizontalAlignment="Left" VerticalContentAlignment="Top" HorizontalContentAlignment="Center" />
+        <Label x:Name="_8HourValue"   FontSize="12" Foreground="Red" FontWeight="Black" Width="88" Content="20.000.000 đ" HorizontalAlignment="Left" VerticalContentAlignment="Top" HorizontalContentAlignment="Right" 
+        	Margin="201,305,0,324" RenderTransformOrigin="0.5,0.5">
+            <Label.RenderTransform>
+                <TransformGroup>
+                    <ScaleTransform/>
+                    <SkewTransform/>
+                    <RotateTransform Angle="-90"/>
+                    <TranslateTransform/>
+                </TransformGroup>
+            </Label.RenderTransform>
+        </Label>
+
+        <!-- 9 hour -->
+        <b:Column x:Name="_9Hour" LeftX="200" LeftY="550" _Height="100" _Width="20" Fill="RoyalBlue" 
+        	Margin="93,44,-68,-43"  />
+        <Label x:Name="_9HourLabel" FontSize="15" Foreground="RoyalBlue" FontWeight="Black" Width="59" Content="9giờ" 
+        	Margin="270,594,0,37" HorizontalAlignment="Left" VerticalContentAlignment="Top" HorizontalContentAlignment="Center" />
+        <Label x:Name="_9HourValue"   FontSize="12" Foreground="Red" FontWeight="Black" Width="88" Content="20.000.000 đ" HorizontalAlignment="Left" VerticalContentAlignment="Top" HorizontalContentAlignment="Right" 
+        	Margin="261,305,0,324" RenderTransformOrigin="0.5,0.5">
+            <Label.RenderTransform>
+                <TransformGroup>
+                    <ScaleTransform/>
+                    <SkewTransform/>
+                    <RotateTransform Angle="-90"/>
+                    <TranslateTransform/>
+                </TransformGroup>
+            </Label.RenderTransform>
+        </Label>
+
+        <!-- 10 hour -->
+        <b:Column x:Name="_10Hour" LeftX="200" LeftY="550" _Height="100" _Width="20" Fill="RoyalBlue" 
+        	Margin="153,44,-120,-43"  />
+        <Label x:Name="_10HourLabel" FontSize="15" Foreground="RoyalBlue" FontWeight="Black" Width="59" Content="10giờ" 
+        	Margin="330,594,0,37" HorizontalAlignment="Left" VerticalContentAlignment="Top" HorizontalContentAlignment="Center" />
+        <Label x:Name="_10HourValue"   FontSize="12" Foreground="Red" FontWeight="Black" Width="88" Content="20.000.000 đ" HorizontalAlignment="Left" VerticalContentAlignment="Top" HorizontalContentAlignment="Right" 
+        	Margin="321,305,0,324" RenderTransformOrigin="0.5,0.5">
+            <Label.RenderTransform>
+                <TransformGroup>
+                    <ScaleTransform/>
+                    <SkewTransform/>
+                    <RotateTransform Angle="-90"/>
+                    <TranslateTransform/>
+                </TransformGroup>
+            </Label.RenderTransform>
+        </Label>
+
+        <!-- 11 hour -->
+        <b:Column x:Name="_11Hour" LeftX="200" LeftY="550" _Height="100" _Width="20" Fill="RoyalBlue" 
+        	Margin="213,44,-174,-43"  />
+        <Label x:Name="_11HourLabel" FontSize="15" Foreground="RoyalBlue" FontWeight="Black" Width="59" Content="11giờ" 
+        	Margin="390,594,0,37" HorizontalAlignment="Left" VerticalContentAlignment="Top" HorizontalContentAlignment="Center" />
+        <Label x:Name="_11HourValue"   FontSize="12" Foreground="Red" FontWeight="Black" Width="88" Content="20.000.000 đ" HorizontalAlignment="Left" VerticalContentAlignment="Top" HorizontalContentAlignment="Right" 
+        	Margin="381,305,0,324" RenderTransformOrigin="0.5,0.5">
+            <Label.RenderTransform>
+                <TransformGroup>
+                    <ScaleTransform/>
+                    <SkewTransform/>
+                    <RotateTransform Angle="-90"/>
+                    <TranslateTransform/>
+                </TransformGroup>
+            </Label.RenderTransform>
+        </Label>
+
+        <!-- 12 hour -->
+        <b:Column x:Name="_12Hour" LeftX="200" LeftY="550" _Height="100" _Width="20" Fill="RoyalBlue" 
+        	Margin="273,44,-228,-43"  />
+        <Label x:Name="_12HourLabel" FontSize="15" Foreground="RoyalBlue" FontWeight="Black" Width="59" Content="12giờ" 
+        	Margin="450,594,0,37" HorizontalAlignment="Left" VerticalContentAlignment="Top" HorizontalContentAlignment="Center" />
+        <Label x:Name="_12HourValue"   FontSize="12" Foreground="Red" FontWeight="Black" Width="88" Content="20.000.000 đ" HorizontalAlignment="Left" VerticalContentAlignment="Top" HorizontalContentAlignment="Right" 
+        	Margin="441,305,0,324" RenderTransformOrigin="0.5,0.5">
+            <Label.RenderTransform>
+                <TransformGroup>
+                    <ScaleTransform/>
+                    <SkewTransform/>
+                    <RotateTransform Angle="-90"/>
+                    <TranslateTransform/>
+                </TransformGroup>
+            </Label.RenderTransform>
+        </Label>
+
+        <!-- 13 hour -->
+        <b:Column x:Name="_13Hour" LeftX="200" LeftY="550" _Height="100" _Width="20" Fill="RoyalBlue" 
+        	Margin="333,44,-282,-43"  />
+        <Label x:Name="_13HourLabel" FontSize="15" Foreground="RoyalBlue" FontWeight="Black" Width="59" Content="13giờ" 
+        	Margin="510,594,0,37" HorizontalAlignment="Left" VerticalContentAlignment="Top" HorizontalContentAlignment="Center" />
+        <Label x:Name="_13HourValue"   FontSize="12" Foreground="Red" FontWeight="Black" Width="88" Content="20.000.000 đ" HorizontalAlignment="Left" VerticalContentAlignment="Top" HorizontalContentAlignment="Right" 
+        	Margin="501,305,0,324" RenderTransformOrigin="0.5,0.5">
+            <Label.RenderTransform>
+                <TransformGroup>
+                    <ScaleTransform/>
+                    <SkewTransform/>
+                    <RotateTransform Angle="-90"/>
+                    <TranslateTransform/>
+                </TransformGroup>
+            </Label.RenderTransform>
+        </Label>
+
+        <!-- 14 hour -->
+        <b:Column x:Name="_14Hour" LeftX="200" LeftY="550" _Height="100" _Width="20" Fill="RoyalBlue" 
+        	Margin="393,44,-340,-43"  />
+        <Label x:Name="_14HourLabel" FontSize="15" Foreground="RoyalBlue" FontWeight="Black" Width="59" Content="14giờ" 
+        	Margin="570,594,0,37" HorizontalAlignment="Left" VerticalContentAlignment="Top" HorizontalContentAlignment="Center" />
+        <Label x:Name="_14HourValue"   FontSize="12" Foreground="Red" FontWeight="Black" Width="88" Content="20.000.000 đ" HorizontalAlignment="Left" VerticalContentAlignment="Top" HorizontalContentAlignment="Right" 
+        	Margin="561,305,0,324" RenderTransformOrigin="0.5,0.5">
+            <Label.RenderTransform>
+                <TransformGroup>
+                    <ScaleTransform/>
+                    <SkewTransform/>
+                    <RotateTransform Angle="-90"/>
+                    <TranslateTransform/>
+                </TransformGroup>
+            </Label.RenderTransform>
+        </Label>
+
+        <!-- 15 hour -->
+        <b:Column x:Name="_15Hour" LeftX="200" LeftY="550" _Height="100" _Width="20" Fill="RoyalBlue" 
+        	Margin="453,44,-396,-43"  />
+        <Label x:Name="_15HourLabe" FontSize="15" Foreground="RoyalBlue" FontWeight="Black" Width="59" Content="15giờ" 
+        	Margin="630,594,0,37" HorizontalAlignment="Left" VerticalContentAlignment="Top" HorizontalContentAlignment="Center" />
+        <Label x:Name="_15HourValue"   FontSize="12" Foreground="Red" FontWeight="Black" Width="88" Content="20.000.000 đ" HorizontalAlignment="Left" VerticalContentAlignment="Top" HorizontalContentAlignment="Right" 
+        	Margin="621,305,0,324" RenderTransformOrigin="0.5,0.5">
+            <Label.RenderTransform>
+                <TransformGroup>
+                    <ScaleTransform/>
+                    <SkewTransform/>
+                    <RotateTransform Angle="-90"/>
+                    <TranslateTransform/>
+                </TransformGroup>
+            </Label.RenderTransform>
+        </Label>
+
+        <!-- 16 hour -->
+        <b:Column x:Name="_16Hour" LeftX="200" LeftY="550" _Height="100" _Width="20" Fill="RoyalBlue" 
+        	Margin="513,44,-448,-43"  />
+        <Label x:Name="_16HourLabel" FontSize="15" Foreground="RoyalBlue" FontWeight="Black" Width="59" Content="16giờ" 
+        	Margin="690,594,0,37" HorizontalAlignment="Left" VerticalContentAlignment="Top" HorizontalContentAlignment="Center" />
+        <Label x:Name="_16HourValue"   FontSize="12" Foreground="Red" FontWeight="Black" Width="88" Content="20.000.000 đ" HorizontalAlignment="Left" VerticalContentAlignment="Top" HorizontalContentAlignment="Right" 
+        	Margin="681,305,0,324" RenderTransformOrigin="0.5,0.5">
+            <Label.RenderTransform>
+                <TransformGroup>
+                    <ScaleTransform/>
+                    <SkewTransform/>
+                    <RotateTransform Angle="-90"/>
+                    <TranslateTransform/>
+                </TransformGroup>
+            </Label.RenderTransform>
+        </Label>
+
+        <!-- 17 hour -->
+        <b:Column x:Name="_17Hour" LeftX="200" LeftY="550" _Height="100" _Width="20" Fill="RoyalBlue" 
+        	Margin="573,44,-498,-43"  />
+        <Label x:Name="_17HourLabel" FontSize="15" Foreground="RoyalBlue" FontWeight="Black" Width="59" Content="17giờ" 
+        	Margin="750,594,0,37" HorizontalAlignment="Left" VerticalContentAlignment="Top" HorizontalContentAlignment="Center" />
+        <Label x:Name="_17HourValue"   FontSize="12" Foreground="Red" FontWeight="Black" Width="88" Content="20.000.000 đ" HorizontalAlignment="Left" VerticalContentAlignment="Top" HorizontalContentAlignment="Right" 
+        	Margin="741,305,0,324" RenderTransformOrigin="0.5,0.5">
+            <Label.RenderTransform>
+                <TransformGroup>
+                    <ScaleTransform/>
+                    <SkewTransform/>
+                    <RotateTransform Angle="-90"/>
+                    <TranslateTransform/>
+                </TransformGroup>
+            </Label.RenderTransform>
+        </Label>
+
+        <!-- 18 hour -->
+        <b:Column x:Name="_18Hour" LeftX="200" LeftY="550" _Height="100" _Width="20" Fill="RoyalBlue" 
+        	Margin="633,44,-550,-43"  />
+        <Label x:Name="_18HourLabel" FontSize="15" Foreground="RoyalBlue" FontWeight="Black" Width="59" Content="18giờ" 
+        	Margin="810,594,0,37" HorizontalAlignment="Left" VerticalContentAlignment="Top" HorizontalContentAlignment="Center" />
+        <Label x:Name="_18HourValue"   FontSize="12" Foreground="Red" FontWeight="Black" Width="88" Content="20.000.000 đ" HorizontalAlignment="Left" VerticalContentAlignment="Top" HorizontalContentAlignment="Right" 
+        	Margin="801,305,0,324" RenderTransformOrigin="0.5,0.5">
+            <Label.RenderTransform>
+                <TransformGroup>
+                    <ScaleTransform/>
+                    <SkewTransform/>
+                    <RotateTransform Angle="-90"/>
+                    <TranslateTransform/>
+                </TransformGroup>
+            </Label.RenderTransform>
+        </Label>
+
+        <!-- 19 hour -->
+        <b:Column x:Name="_19Hour" LeftX="200" LeftY="550" _Height="100" _Width="20" Fill="RoyalBlue" 
+        	Margin="693,44,-600,-43"  />
+        <Label x:Name="_19HourLabel" FontSize="15" Foreground="RoyalBlue" FontWeight="Black" Width="59" Content="19giờ" 
+        	Margin="870,594,0,37" HorizontalAlignment="Left" VerticalContentAlignment="Top" HorizontalContentAlignment="Center" />
+        <Label x:Name="_19HourValue"   FontSize="12" Foreground="Red" FontWeight="Black" Width="88" Content="20.000.000 đ" HorizontalAlignment="Left" VerticalContentAlignment="Top" HorizontalContentAlignment="Right" 
+        	Margin="861,305,0,324" RenderTransformOrigin="0.5,0.5">
+            <Label.RenderTransform>
+                <TransformGroup>
+                    <ScaleTransform/>
+                    <SkewTransform/>
+                    <RotateTransform Angle="-90"/>
+                    <TranslateTransform/>
+                </TransformGroup>
+            </Label.RenderTransform>
+        </Label>
+
+        <!--20 hour -->
+        <b:Column x:Name="_20Hour" LeftX="200" LeftY="550" _Height="100" _Width="20" Fill="RoyalBlue" 
+        	Margin="753,44,-652,-43"  />
+        <Label x:Name="_20HourLabel" FontSize="15" Foreground="RoyalBlue" FontWeight="Black" Width="59" Content="20giờ" 
+        	Margin="930,594,0,37" HorizontalAlignment="Left" VerticalContentAlignment="Top" HorizontalContentAlignment="Center" />
+        <Label x:Name="_20HourValue"   FontSize="12" Foreground="Red" FontWeight="Black" Width="88" Content="20.000.000 đ" HorizontalAlignment="Left" VerticalContentAlignment="Top" HorizontalContentAlignment="Right" 
+        	Margin="921,305,0,324" RenderTransformOrigin="0.5,0.5">
+            <Label.RenderTransform>
+                <TransformGroup>
+                    <ScaleTransform/>
+                    <SkewTransform/>
+                    <RotateTransform Angle="-90"/>
+                    <TranslateTransform/>
+                </TransformGroup>
+            </Label.RenderTransform>
+        </Label>
+
+        <!-- 21 hour -->
+        <b:Column x:Name="_21Hour" LeftX="200" LeftY="550" _Height="100" _Width="20" Fill="RoyalBlue" 
+        	Margin="813,44,-708,-43"  />
+        <Label x:Name="_21HourLabel" FontSize="15" Foreground="RoyalBlue" FontWeight="Black" Width="59" Content="21giờ" 
+        	Margin="990,594,0,37" HorizontalAlignment="Left" VerticalContentAlignment="Top" HorizontalContentAlignment="Center" />
+        <Label x:Name="_21HourValue"   FontSize="12" Foreground="Red" FontWeight="Black" Width="88" Content="20.000.000 đ" HorizontalAlignment="Left" VerticalContentAlignment="Top" HorizontalContentAlignment="Right" 
+        	Margin="981,305,0,324" RenderTransformOrigin="0.5,0.5">
+            <Label.RenderTransform>
+                <TransformGroup>
+                    <ScaleTransform/>
+                    <SkewTransform/>
+                    <RotateTransform Angle="-90"/>
+                    <TranslateTransform/>
+                </TransformGroup>
+            </Label.RenderTransform>
+        </Label>
+
+        <!-- 22 hour -->
+        <b:Column x:Name="_22Hour" LeftX="200" LeftY="550" _Height="100" _Width="20" Fill="RoyalBlue" 
+        	Margin="873,44,-764,-43"  />
+        <Label x:Name="_22HourLabel" FontSize="15" Foreground="RoyalBlue" FontWeight="Black" Width="65" Content="22giờ→" 
+        	Margin="1050,594,0,37" HorizontalAlignment="Left" VerticalContentAlignment="Top" HorizontalContentAlignment="Center" />
+        <Label x:Name="_22HourValue"   FontSize="12" Foreground="Red" FontWeight="Black" Width="88" Content="20.000.000 đ" HorizontalAlignment="Left" VerticalContentAlignment="Top" HorizontalContentAlignment="Right" 
+        	Margin="1041,305,0,324" RenderTransformOrigin="0.5,0.5">
+            <Label.RenderTransform>
+                <TransformGroup>
+                    <ScaleTransform/>
+                    <SkewTransform/>
+                    <RotateTransform Angle="-90"/>
+                    <TranslateTransform/>
+                </TransformGroup>
+            </Label.RenderTransform>
+        </Label>
+        <Label x:Name="PieChartName_Copy1" FontFamily="Roboto" FontSize="15" FontStyle="Oblique" Content="Biểu đồ: Doanh số theo ngành hàng." HorizontalAlignment="Left" Margin="619,232,0,0" VerticalAlignment="Top" Width="264" Height="28" RenderTransformOrigin="0.01,5.397" />
+
+
+
+
+    </Grid>
+</Window>

@@ -1,0 +1,323 @@
+﻿<Window x:Class="CashierSoft.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Cashier Soft V1.0" Height="720" Width="1350"
+        
+        FocusManager.FocusedElement="{Binding ElementName=BarCode}" ResizeMode="NoResize" WindowStartupLocation="CenterScreen" Foreground="WhiteSmoke" Background="#FF03C6FC" Closing="MainWindow_Closing_Event" >
+
+    <Window.Resources>
+
+        <Style x:Key="SuperMarketName" TargetType="{x:Type Label}">
+            <Setter Property="FontFamily" Value="Calibri"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+            <Setter Property="HorizontalContentAlignment" Value="Center"/>
+            <Setter Property="VerticalContentAlignment" Value="Top"/>
+            <Setter Property="FontSize" Value="28"/>
+            <Setter Property="Height" Value="40"/>
+            <Setter Property="VerticalAlignment" Value="Top"/>
+        </Style>
+
+        <Style x:Key="SuperMarketAddress" TargetType="{x:Type Label}">
+            <Setter Property="FontFamily" Value="Calibri"/>
+            <Setter Property="FontWeight" Value="Normal"/>
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+            <Setter Property="HorizontalContentAlignment" Value="Center"/>
+            <Setter Property="VerticalContentAlignment" Value="Top"/>
+            <Setter Property="FontSize" Value="12"/>
+            <Setter Property="Height" Value="22"/>
+        </Style>
+
+        <Style x:Key="SuperMarketSologan" TargetType="{x:Type Label}">
+            <Setter Property="FontFamily" Value="Calibri"/>
+            <Setter Property="FontWeight" Value="Medium"/>
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+            <Setter Property="HorizontalContentAlignment" Value="Center"/>
+            <Setter Property="FontSize" Value="20"/>
+            <Setter Property="FontStyle" Value="Italic"/>
+            <Setter Property="Height" Value="32"/>
+        </Style>
+
+        <Style x:Key="LineStyle" TargetType="{x:Type Line}">
+            <Setter Property="Stroke" Value="Black"/>
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+            <Setter Property="StrokeThickness" Value="2"/>
+            <Setter Property="X1" Value="0"/>
+            <Setter Property="X2" Value="500"/>
+        </Style>
+
+        <Style x:Key="DataGridHeaderStyle" TargetType="{x:Type DataGridColumnHeader}">
+            <Setter Property="FontFamily" Value="Calibri"/>
+            <Setter Property="FontSize" Value="13"/>
+            <Setter Property="HorizontalContentAlignment" Value="Right"/>
+            <Setter Property="VerticalContentAlignment" Value="Top"/>
+            <Setter Property="Height" Value="23"/>
+
+        </Style>
+
+        <Style x:Key="GoodNameStyle" TargetType="{x:Type DataGridCell}">
+            <Setter Property="FontFamily" Value="Calibri"/>
+            <Setter Property="FontSize" Value="13"/>
+            <Setter Property="HorizontalContentAlignment" Value="Left"/>
+        </Style>
+
+        <Style x:Key="OtherColumnStyle" TargetType="{x:Type DataGridCell}">
+            <Setter Property="FontFamily" Value="Calibri"/>
+            <Setter Property="FontSize" Value="13"/>
+            <Setter Property="HorizontalContentAlignment" Value="Right"/>
+        </Style>
+
+        <Style x:Key="RowStyle" TargetType="{x:Type DataGridRow}">
+            <Setter Property="BorderBrush" Value="{x:Null}"/>
+        </Style>
+
+        <Style x:Key="TotalPrice" TargetType="{x:Type Label}">
+            <Setter Property="FontFamily" Value="Calibri"/>
+            <Setter Property="FontWeight" Value="Normal"/>
+            <Setter Property="HorizontalAlignment" Value="Left"/>
+            <Setter Property="HorizontalContentAlignment" Value="Left"/>
+            <Setter Property="VerticalContentAlignment" Value="Top"/>
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="Height" Value="26"/>
+        </Style>
+
+        <Style x:Key="TotalPValue" TargetType="{x:Type Label}">
+            <Setter Property="FontFamily" Value="Calibri"/>
+            <Setter Property="FontWeight" Value="Normal"/>
+            <Setter Property="HorizontalAlignment" Value="Right"/>
+            <Setter Property="HorizontalContentAlignment" Value="Right"/>
+            <Setter Property="VerticalContentAlignment" Value="Top"/>
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="Height" Value="26"/>
+            <Setter Property="Margin" Value="0,0,0,0"/>
+        </Style>
+
+        <Style x:Key="ThahkYou" TargetType="{x:Type Label}">
+            <Setter Property="FontFamily" Value="Calibri"/>
+            <Setter Property="FontWeight" Value="Medium"/>
+            <Setter Property="HorizontalAlignment" Value="Left"/>
+            <Setter Property="HorizontalContentAlignment" Value="Center"/>
+            <Setter Property="VerticalContentAlignment" Value="Top"/>
+            <Setter Property="FontSize" Value="15"/>
+            <Setter Property="Height" Value="25"/>
+            <Setter Property="Margin" Value="0,0,0,0"/>
+        </Style>
+
+        <Style x:Key="Note" TargetType="{x:Type Label}">
+            <Setter Property="FontFamily" Value="Calibri"/>
+            <Setter Property="FontWeight" Value="Normal"/>
+            <Setter Property="HorizontalAlignment" Value="Left"/>
+            <Setter Property="HorizontalContentAlignment" Value="Left"/>
+            <Setter Property="VerticalContentAlignment" Value="Top"/>
+            <Setter Property="FontSize" Value="12"/>
+            <Setter Property="Height" Value="20"/>
+        </Style>
+
+        <Style x:Key="GoodName" TargetType="{x:Type Label}">
+            <Setter Property="FontFamily" Value="Calibri"/>
+            <Setter Property="FontWeight" Value="Normal"/>
+            <Setter Property="HorizontalAlignment" Value="Left"/>
+            <Setter Property="HorizontalContentAlignment" Value="Left"/>
+            <Setter Property="VerticalContentAlignment" Value="Top"/>
+            <Setter Property="FontSize" Value="12"/>
+            <Setter Property="Height" Value="12"/>
+        </Style>
+
+        <Style x:Key="PriceInfo1" TargetType="{x:Type Label}">
+            <Setter Property="FontFamily" Value="Calibri"/>
+            <Setter Property="FontWeight" Value="Normal"/>
+            <Setter Property="HorizontalAlignment" Value="Right"/>
+            <Setter Property="HorizontalContentAlignment" Value="Left"/>
+            <Setter Property="VerticalContentAlignment" Value="Top"/>
+            <Setter Property="FontSize" Value="12"/>
+            <Setter Property="Height" Value="22"/>
+        </Style>
+
+        <Style x:Key="PriceInfo2" TargetType="{x:Type Label}">
+            <Setter Property="FontFamily" Value="Calibri"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="HorizontalAlignment" Value="Right"/>
+            <Setter Property="HorizontalContentAlignment" Value="Left"/>
+            <Setter Property="VerticalContentAlignment" Value="Top"/>
+            <Setter Property="FontSize" Value="13"/>
+            <Setter Property="Height" Value="13"/>
+        </Style>
+
+        <Style x:Key="PriceInfo3" TargetType="{x:Type Label}">
+            <Setter Property="FontFamily" Value="Calibri"/>
+            <Setter Property="FontWeight" Value="Normal"/>
+            <Setter Property="HorizontalAlignment" Value="Right"/>
+            <Setter Property="HorizontalContentAlignment" Value="Left"/>
+            <Setter Property="VerticalContentAlignment" Value="Top"/>
+            <Setter Property="FontSize" Value="12"/>
+            <Setter Property="Height" Value="22"/>
+        </Style>
+
+        
+
+        <DataGrid x:Key="DataGridOnBill" AutoGenerateColumns="False" GridLinesVisibility="None" HorizontalGridLinesBrush="{x:Null}" VerticalGridLinesBrush="{x:Null}" BorderBrush="{x:Null}">
+            <DataGrid.Columns>
+                <DataGridTextColumn Width="8"  Header="" Binding="{Binding Path=number}" CellStyle="{DynamicResource GoodNameStyle}">
+                    <DataGridTextColumn.ElementStyle>
+                        <Style TargetType="{x:Type TextBlock}">
+                            <Setter Property="HorizontalAlignment" Value="Right"/>
+                        </Style>
+                    </DataGridTextColumn.ElementStyle>
+                </DataGridTextColumn>
+                <DataGridTextColumn Width="120" Header="TÊN HÀNG" Binding="{Binding Path=goodName}"  CellStyle="{DynamicResource GoodNameStyle}"/>
+                <DataGridTextColumn Width="50" Header="   GIÁ" Binding="{Binding Path=PricePerUnit,StringFormat=N0,ConverterCulture=vi-VN}" CellStyle="{DynamicResource GoodNameStyle}">
+                    <DataGridTextColumn.ElementStyle>
+                        <Style TargetType="{x:Type TextBlock}">
+                            <Setter Property="HorizontalAlignment" Value="Right"/>
+                        </Style>
+                    </DataGridTextColumn.ElementStyle>
+                </DataGridTextColumn>
+                <DataGridTextColumn Width="17" Header="" Binding="{Binding Path=quantumn}" CellStyle="{DynamicResource GoodNameStyle}">
+                    <DataGridTextColumn.ElementStyle>
+                        <Style TargetType="{x:Type TextBlock}">
+                            <Setter Property="HorizontalAlignment" Value="Right"/>
+                        </Style>
+                    </DataGridTextColumn.ElementStyle>
+                </DataGridTextColumn>
+                <DataGridTextColumn Width="55" Header="     T.TIỀN" Binding="{Binding Path=SoldPrice,StringFormat=N0,ConverterCulture=vi-VN}" CellStyle="{DynamicResource OtherColumnStyle}">
+                    <DataGridTextColumn.ElementStyle>
+                        <Style TargetType="{x:Type TextBlock}">
+                            <Setter Property="HorizontalAlignment" Value="Right"/>
+                        </Style>
+                    </DataGridTextColumn.ElementStyle>
+                </DataGridTextColumn>
+            </DataGrid.Columns>
+        </DataGrid>
+    </Window.Resources>
+
+    <Grid KeyboardNavigation.TabNavigation="None" x:Name="GridMain"
+         PreviewKeyDown="Grid_PreviewKeyDown">
+        <DataGrid KeyboardNavigation.TabNavigation="None" IsReadOnly="True" x:Name="SoldList_DataGrid" Margin="556,113,22,0" VerticalAlignment="Top" AutoGenerateColumns="False" Height="495" BorderThickness="3" ColumnHeaderHeight="30" BorderBrush="White" Background="White" FontFamily="Roboto" FontSize="15" HorizontalGridLinesBrush="Black" VerticalGridLinesBrush="Black" HorizontalScrollBarVisibility="Hidden">
+            <DataGrid.Columns>
+                <DataGridTextColumn Width="30" Header="STT" Binding="{Binding Path=number}">
+                    <DataGridTextColumn.ElementStyle>
+                        <Style TargetType="{x:Type TextBlock}">
+                            <Setter Property="HorizontalAlignment" Value="Right"/>
+                        </Style>
+                    </DataGridTextColumn.ElementStyle>
+                </DataGridTextColumn>
+                <DataGridTextColumn Width="505" Header="Tên Hàng" Binding="{Binding Path=goodName}">
+                </DataGridTextColumn>
+                <DataGridTextColumn Width="90" Header="Giá" Binding="{Binding Path=PricePerUnit,StringFormat=C0,ConverterCulture=vi-VN}">
+                    <DataGridTextColumn.ElementStyle>
+                        <Style TargetType="{x:Type TextBlock}">
+                            <Setter Property="HorizontalAlignment" Value="Right"/>
+                        </Style>
+                    </DataGridTextColumn.ElementStyle>
+                </DataGridTextColumn>
+                <DataGridTextColumn Width="30" Header="S.L" Binding="{Binding Path=quantumn}">
+                    <DataGridTextColumn.ElementStyle>
+                        <Style TargetType="{x:Type TextBlock}">
+                            <Setter Property="HorizontalAlignment" Value="Right"/>
+                        </Style>
+                    </DataGridTextColumn.ElementStyle>
+                </DataGridTextColumn>
+                <DataGridTextColumn Width="90" Header="Thành Tiền" Binding="{Binding Path=SoldPrice,StringFormat=C0,ConverterCulture=vi-VN}">
+                    <DataGridTextColumn.ElementStyle>
+                        <Style TargetType="{x:Type TextBlock}">
+                            <Setter Property="HorizontalAlignment" Value="Right"/>
+                        </Style>
+                    </DataGridTextColumn.ElementStyle>
+                </DataGridTextColumn>
+            </DataGrid.Columns>
+            <DataGrid.RowStyle>
+                <Style TargetType="{x:Type DataGridRow}">
+                    <Setter Property="FontFamily" Value="Roboto"/>
+                    <Setter Property="FontWeight" Value="Light"/>
+                    <Setter Property="FontSize" Value="18"/>
+                    <Setter Property="FontWeight" Value="SemiBold"/>
+                </Style>
+            </DataGrid.RowStyle>
+        </DataGrid>
+        <TextBox x:Name="LastPrice" HorizontalContentAlignment="Right" VerticalContentAlignment="Center" FontSize="40" FontFamily="Roboto" Height="54" Margin="950,611,22,0" TextWrapping="Wrap" VerticalAlignment="Top" BorderThickness="3" BorderBrush="White" Foreground="Red"/>
+        <TextBox x:Name="BarCode" HorizontalContentAlignment="Right" VerticalContentAlignment="Center" FontSize="30" FontFamily="Roboto" HorizontalAlignment="Left" Height="54" Margin="27,611,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="228" TextChanged="BarCode_TextChanged_1" GotFocus="BarCodeTB_GetFocus" RenderTransformOrigin="1.754,-5.773" PreviewKeyDown="BarCode_PKD" KeyDown="BarCode_KD" />
+        <Border BorderBrush="White" BorderThickness="3" Height="54" Margin="556,611,387,0" VerticalAlignment="Top" Background="#FFE62727"/>
+        <Label Content="Tổng Cộng:" FontSize="36" FontStyle="Normal" HorizontalContentAlignment="Center" HorizontalAlignment="Left" Height="76" Margin="597,597,0,0" VerticalAlignment="Top" Width="320" BorderThickness="0" VerticalContentAlignment="Center" Foreground="White" FontFamily="Roboto"/>
+        
+        <Button Content="F1" HorizontalContentAlignment="Center" VerticalContentAlignment="Center" HorizontalAlignment="Left" Height="60" Margin="34,59,0,0" VerticalAlignment="Top" Width="60" RenderTransformOrigin="0.5,0.5" IsTabStop="False" FontSize="25" FontWeight="Medium" Background="White" FontFamily="Roboto" Foreground="#FF03C6FC" BorderBrush="White" >
+            <Button.Template>
+                <ControlTemplate TargetType="{x:Type Button}">
+                    <Grid>
+                        <Ellipse Fill="Gray"/>
+                        <ContentPresenter Content="{TemplateBinding Content}" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                    </Grid>
+                </ControlTemplate>
+            </Button.Template>
+        </Button>
+        <Label x:Name="F1Mode_Label" Content="Nhập Tay" FontSize="20" HorizontalContentAlignment="Center" HorizontalAlignment="Left" Height="42" Margin="2,22,0,0" VerticalAlignment="Top" Width="124" RenderTransformOrigin="-0.006,0.617" FontFamily="Roboto" Foreground="Gray"/>
+        <Button Content="F4" HorizontalContentAlignment="Center" VerticalContentAlignment="Center" HorizontalAlignment="Left" Height="60" Margin="162,59,0,0" VerticalAlignment="Top" Width="60" RenderTransformOrigin="-2.364,-0.558" Background="#FFDE4A1F" IsTabStop="False" FontSize="25" Foreground="#FF03C6FC" FontFamily="Roboto">
+            <Button.Template>
+                <ControlTemplate TargetType="{x:Type Button}">
+                    <Grid>
+                        <Ellipse Fill="Red"/>
+                        <ContentPresenter Content="{TemplateBinding Content}" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                    </Grid>
+                </ControlTemplate>
+            </Button.Template>
+        </Button>
+        <Label Content="Hủy" FontSize="20" FontStyle="Normal" HorizontalContentAlignment="Center" HorizontalAlignment="Left" Height="42" Margin="131,21,0,0" VerticalAlignment="Top" Width="124" RenderTransformOrigin="-0.006,0.617" Foreground="Red" FontFamily="Roboto"/>
+        <Button Content="F8" HorizontalContentAlignment="Center" VerticalContentAlignment="Center" HorizontalAlignment="Left" Height="60" Margin="297,59,0,0" VerticalAlignment="Top" Width="60" RenderTransformOrigin="-2.364,-0.558" Background="#FFDE4A1F" IsTabStop="False" FontSize="25" Foreground="#FF03C6FC" FontFamily="Roboto">
+            <Button.Template>
+                <ControlTemplate TargetType="{x:Type Button}">
+                    <Grid>
+                        <Ellipse Fill="Yellow"/>
+                        <ContentPresenter Content="{TemplateBinding Content}" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                    </Grid>
+                </ControlTemplate>
+            </Button.Template>
+        </Button>
+        <Label Content="Thanh Toán" FontSize="20" FontStyle="Normal" HorizontalContentAlignment="Center" HorizontalAlignment="Left" Height="42" Margin="265,21,0,0" VerticalAlignment="Top" Width="124" RenderTransformOrigin="-0.006,0.617" Foreground="Yellow" FontFamily="Roboto"/>
+        <Button Content="F12" HorizontalContentAlignment="Center" VerticalContentAlignment="Center" HorizontalAlignment="Left" Height="60" Margin="436,59,0,0" VerticalAlignment="Top" Width="60" RenderTransformOrigin="-2.364,-0.558" Background="#FFDE4A1F" IsTabStop="False" FontSize="25" FontFamily="Roboto" Foreground="#FF03C6FC">
+            <Button.Template>
+                <ControlTemplate TargetType="{x:Type Button}">
+                    <Grid>
+                        <Ellipse Fill="Green"/>
+                        <ContentPresenter Content="{TemplateBinding Content}" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                    </Grid>
+                </ControlTemplate>
+            </Button.Template>
+        </Button>
+        <Label Content="Sửa Số Lượng" FontSize="20" FontStyle="Normal" HorizontalContentAlignment="Center" HorizontalAlignment="Left" Height="48" Margin="396,21,0,0" VerticalAlignment="Top" Width="140" RenderTransformOrigin="-0.006,0.617" Foreground="Green" FontFamily="Roboto"/>
+        <Border BorderBrush="#FFFBFBFB" BorderThickness="3" Height="95" Margin="556,18,22,0" VerticalAlignment="Top" Background="#FFA1C057">
+            <Label Content="Siêu Thị G7 Đức Đạt" FontSize="40" FontStyle="Normal" HorizontalContentAlignment="Center" HorizontalAlignment="Left" Height="60" VerticalAlignment="Top" Width="413" Margin="181,-2,0,0" Foreground="White" FontFamily="Roboto"/>
+        </Border>
+        <Button x:Name="PrintPrice_Button"  HorizontalAlignment="Left" Height="60" Margin="33,497,0,0" VerticalAlignment="Top" Width="60" RenderTransformOrigin="0.5,0.5" Background="{x:Null}" BorderBrush="#FF03C6FC" Click="PrintPrice_Button_Click" >
+            <StackPanel Orientation="Horizontal">
+                <Image Source="Images/printprice.jpg" Width="54" Height="62">
+                    <Image.OpacityMask>
+                        <ImageBrush ImageSource="Images/excel.jpg"/>
+                    </Image.OpacityMask>
+                </Image>
+            </StackPanel>
+        </Button>
+        <Label Content="In Thẻ Giá" FontSize="20" HorizontalContentAlignment="Center" HorizontalAlignment="Left" Height="42" Margin="2,558,0,0" VerticalAlignment="Top" Width="124" RenderTransformOrigin="-0.006,0.617" FontFamily="Roboto" Foreground="White"/>
+        <Button x:Name="AddGood_Button"  HorizontalAlignment="Left" Height="60" Margin="162,497,0,0" VerticalAlignment="Top" Width="60" RenderTransformOrigin="-2.364,-0.558" Background="{x:Null}" BorderBrush="#FF03C6FC" Click="AddGood_Button_Click" >
+            <StackPanel Orientation="Horizontal">
+                <Image Source="Images/adddata2.jpg" Width="54" Height="62" OpacityMask="#FFFDFDFD"/>
+            </StackPanel>
+        </Button>
+        <Label Content="+ 1 Dữ Liệu" FontSize="20" FontStyle="Normal" HorizontalContentAlignment="Center" HorizontalAlignment="Left" Height="42" Margin="131,557,0,0" VerticalAlignment="Top" Width="124" RenderTransformOrigin="-0.006,0.617" Foreground="White" FontFamily="Roboto"/>
+        <Button x:Name="EditData_Button" HorizontalAlignment="Left" Height="60" Margin="297,497,0,0" VerticalAlignment="Top" Width="60" RenderTransformOrigin="-2.364,-0.558" Background="{x:Null}" BorderBrush="#FF03C6FC" Click="EditData_Button_Click">
+            <StackPanel Orientation="Horizontal">
+                <Image Source="Images/editdata.jpg" Width="54" Height="62" OpacityMask="#FFFDFDFD"/>
+            </StackPanel>
+        </Button>
+        <Label Content="Sửa Dữ Liệu" FontSize="20" FontStyle="Normal" HorizontalContentAlignment="Center" HorizontalAlignment="Left" Height="42" Margin="265,557,0,0" VerticalAlignment="Top" Width="124" RenderTransformOrigin="-0.006,0.617" Foreground="White" FontFamily="Roboto"/>
+        <Button Name="Statistical_Button" Click="SBT_Click" HorizontalAlignment="Left" Height="60" Margin="436,497,0,0" VerticalAlignment="Top" Width="60" RenderTransformOrigin="-2.364,-0.558" Background="{x:Null}" BorderBrush="#FF03C6FC">
+            <StackPanel Orientation="Horizontal">
+                <Image Source="Images/thongke.jpg" Width="54" Height="62" OpacityMask="#FFFDFDFD"/>
+            </StackPanel>
+        </Button>
+        <Label Content="Thống Kê" FontSize="20" FontStyle="Normal" HorizontalContentAlignment="Center" HorizontalAlignment="Left" Height="48" Margin="396,557,0,0" VerticalAlignment="Top" Width="140" RenderTransformOrigin="-0.006,0.617" Foreground="White" FontFamily="Roboto"/>
+        <Image x:Name="ModeOperation_Image" HorizontalAlignment="Left" Height="258" Margin="99,187,0,0" VerticalAlignment="Top" Width="348" Source="Images/ScanMachine.png"/>
+        <TextBox x:Name="AddMoney_TextBox" HorizontalContentAlignment="Right" VerticalContentAlignment="Center" FontSize="40" FontFamily="Roboto" HorizontalAlignment="Left" Height="54" Margin="293,611,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="228" RenderTransformOrigin="1.754,-5.773" PreviewKeyDown="AMTB_PKD" Foreground="Red" GotFocus="AMTB_GetFocus" KeyDown="AMTB_KD"/>
+        <Label Content="36 13C - Tổ 50 Kp 3 P Tân Thới Nhất Q 12" FontSize="20" FontStyle="Normal" HorizontalContentAlignment="Center" HorizontalAlignment="Left" Height="48" Margin="738,67,0,0" VerticalAlignment="Top" Width="422" Foreground="White" FontFamily="Roboto"/>
+
+
+    </Grid>
+</Window>

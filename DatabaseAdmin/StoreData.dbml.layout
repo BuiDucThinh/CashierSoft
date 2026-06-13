@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ordesignerObjectsDiagram dslVersion="1.0.0.0" absoluteBounds="0, 0, 11, 8.5" name="StoreData">
+  <DataContextMoniker Name="/StoreDataDataContext" />
+  <nestedChildShapes>
+    <classShape Id="396a9c54-581a-459a-a385-2f8e695f38e4" absoluteBounds="1.75, 0.5, 2, 3.8862125651041666">
+      <DataClassMoniker Name="/StoreDataDataContext/GoodsList" />
+      <nestedChildShapes>
+        <elementListCompartment Id="604d446c-094c-41d1-850e-09d8813a0e56" absoluteBounds="1.7649999999999997, 0.96, 1.9700000000000002, 3.3262125651041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="22efde68-ff02-458d-8790-bb00cc83b2a5" absoluteBounds="5, 0.625, 2, 2.3478011067708335">
+      <DataClassMoniker Name="/StoreDataDataContext/SoldList" />
+      <nestedChildShapes>
+        <elementListCompartment Id="61c18ac0-b4f8-4b49-9cf0-7c9b5eaa89ff" absoluteBounds="5.015, 1.085, 1.9700000000000002, 1.7878011067708335" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+  </nestedChildShapes>
+</ordesignerObjectsDiagram>

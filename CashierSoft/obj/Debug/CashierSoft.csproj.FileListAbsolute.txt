@@ -1,0 +1,406 @@
+F:\C#Practice\VisualStudio\Project\CashierSoft\CashierSoft\bin\Debug\CashierSoft.exe.config
+F:\C#Practice\VisualStudio\Project\CashierSoft\CashierSoft\bin\Debug\CashierSoft.exe
+F:\C#Practice\VisualStudio\Project\CashierSoft\CashierSoft\bin\Debug\CashierSoft.pdb
+F:\C#Practice\VisualStudio\Project\CashierSoft\CashierSoft\bin\Debug\DatabaseAdmin.exe
+F:\C#Practice\VisualStudio\Project\CashierSoft\CashierSoft\bin\Debug\DatabaseAdmin.pdb
+F:\C#Practice\VisualStudio\Project\CashierSoft\CashierSoft\obj\Debug\CashierSoft.csprojResolveAssemblyReference.cache
+F:\C#Practice\VisualStudio\Project\CashierSoft\CashierSoft\obj\Debug\MainWindow.baml
+F:\C#Practice\VisualStudio\Project\CashierSoft\CashierSoft\obj\Debug\MainWindow.g.cs
+F:\C#Practice\VisualStudio\Project\CashierSoft\CashierSoft\obj\Debug\App.g.cs
+F:\C#Practice\VisualStudio\Project\CashierSoft\CashierSoft\obj\Debug\CashierSoft_MarkupCompile.cache
+F:\C#Practice\VisualStudio\Project\CashierSoft\CashierSoft\obj\Debug\CashierSoft.g.resources
+F:\C#Practice\VisualStudio\Project\CashierSoft\CashierSoft\obj\Debug\CashierSoft.Properties.Resources.resources
+F:\C#Practice\VisualStudio\Project\CashierSoft\CashierSoft\obj\Debug\CashierSoft.csproj.GenerateResource.Cache
+F:\C#Practice\VisualStudio\Project\CashierSoft\CashierSoft\obj\Debug\CashierSoft.exe
+F:\C#Practice\VisualStudio\Project\CashierSoft\CashierSoft\obj\Debug\CashierSoft.pdb
+F:\C#Practice\VisualStudio\Project\CashierSoft\CashierSoft\obj\Debug\UpdateQuantum.baml
+F:\C#Practice\VisualStudio\Project\CashierSoft\CashierSoft\obj\Debug\UpdateQuantum.g.cs
+F:\C#Practice\VisualStudio\Project\CashierSoft\CashierSoft\obj\Debug\AddGood.baml
+F:\C#Practice\VisualStudio\Project\CashierSoft\CashierSoft\obj\Debug\AddGood.g.cs
+F:\C#Practice\VisualStudio\Project\CashierSoft\CashierSoft\obj\Debug\UpdateGood.baml
+F:\C#Practice\VisualStudio\Project\CashierSoft\CashierSoft\obj\Debug\UpdateGood.g.cs
+F:\C#Practice\VisualStudio\Project\CashierSoft\CashierSoft\obj\Debug\CashierSoft_Content.g.cs
+F:\C#Practice\VisualStudio\Project\CashierSoft\CashierSoft\bin\Debug\554__bebeto__Ambient_loop.mp3
+F:\C#Practice\VisualStudio\Project\CashierSoft\CashierSoft\bin\Debug\hclmvlnt.mp3
+F:\C#Practice\VisualStudio\Project\CashierSoft\CashierSoft\obj\Debug\PayConfirm.baml
+F:\C#Practice\VisualStudio\Project\CashierSoft\CashierSoft\obj\Debug\PayConfirm.g.cs
+D:\VisualStudio\CashierSoft\CashierSoft\bin\Debug\CashierSoft.exe.config
+D:\VisualStudio\CashierSoft\CashierSoft\obj\Debug\CashierSoft.exe
+D:\VisualStudio\CashierSoft\CashierSoft\obj\Debug\CashierSoft.pdb
+D:\VisualStudio\CashierSoft\CashierSoft\bin\Debug\hclmvlnt.mp3
+D:\VisualStudio\CashierSoft\CashierSoft\bin\Debug\554__bebeto__Ambient_loop.mp3
+D:\VisualStudio\CashierSoft\CashierSoft\bin\Debug\CashierSoft.exe
+D:\VisualStudio\CashierSoft\CashierSoft\bin\Debug\CashierSoft.pdb
+D:\VisualStudio\CashierSoft\CashierSoft\bin\Debug\DatabaseAdmin.exe
+D:\VisualStudio\CashierSoft\CashierSoft\bin\Debug\DatabaseAdmin.pdb
+D:\VisualStudio\CashierSoft\CashierSoft\obj\Debug\CashierSoft.csprojResolveAssemblyReference.cache
+D:\VisualStudio\CashierSoft\CashierSoft\obj\Debug\AddGood.baml
+D:\VisualStudio\CashierSoft\CashierSoft\obj\Debug\MainWindow.baml
+D:\VisualStudio\CashierSoft\CashierSoft\obj\Debug\PayConfirm.baml
+D:\VisualStudio\CashierSoft\CashierSoft\obj\Debug\UpdateGood.baml
+D:\VisualStudio\CashierSoft\CashierSoft\obj\Debug\UpdateQuantum.baml
+D:\VisualStudio\CashierSoft\CashierSoft\obj\Debug\AddGood.g.cs
+D:\VisualStudio\CashierSoft\CashierSoft\obj\Debug\MainWindow.g.cs
+D:\VisualStudio\CashierSoft\CashierSoft\obj\Debug\PayConfirm.g.cs
+D:\VisualStudio\CashierSoft\CashierSoft\obj\Debug\UpdateGood.g.cs
+D:\VisualStudio\CashierSoft\CashierSoft\obj\Debug\UpdateQuantum.g.cs
+D:\VisualStudio\CashierSoft\CashierSoft\obj\Debug\App.g.cs
+D:\VisualStudio\CashierSoft\CashierSoft\obj\Debug\CashierSoft_Content.g.cs
+D:\VisualStudio\CashierSoft\CashierSoft\obj\Debug\CashierSoft_MarkupCompile.cache
+D:\VisualStudio\CashierSoft\CashierSoft\obj\Debug\CashierSoft.g.resources
+D:\VisualStudio\CashierSoft\CashierSoft\obj\Debug\CashierSoft.Properties.Resources.resources
+D:\VisualStudio\CashierSoft\CashierSoft\obj\Debug\CashierSoft.csproj.GenerateResource.Cache
+C:\Users\Tien Nghi\Downloads\New folder\CashierSoft\CashierSoft\bin\Debug\CashierSoft.exe.config
+C:\Users\Tien Nghi\Downloads\New folder\CashierSoft\CashierSoft\obj\Debug\CashierSoft.exe
+C:\Users\Tien Nghi\Downloads\New folder\CashierSoft\CashierSoft\obj\Debug\CashierSoft.pdb
+C:\Users\Tien Nghi\Downloads\New folder\CashierSoft\CashierSoft\bin\Debug\hclmvlnt.mp3
+C:\Users\Tien Nghi\Downloads\New folder\CashierSoft\CashierSoft\bin\Debug\554__bebeto__Ambient_loop.mp3
+C:\Users\Tien Nghi\Downloads\New folder\CashierSoft\CashierSoft\bin\Debug\CashierSoft.exe
+C:\Users\Tien Nghi\Downloads\New folder\CashierSoft\CashierSoft\bin\Debug\CashierSoft.pdb
+C:\Users\Tien Nghi\Downloads\New folder\CashierSoft\CashierSoft\bin\Debug\DatabaseAdmin.exe
+C:\Users\Tien Nghi\Downloads\New folder\CashierSoft\CashierSoft\bin\Debug\DatabaseAdmin.pdb
+C:\Users\Tien Nghi\Downloads\New folder\CashierSoft\CashierSoft\obj\Debug\CashierSoft.csprojResolveAssemblyReference.cache
+C:\Users\Tien Nghi\Downloads\New folder\CashierSoft\CashierSoft\obj\Debug\AddGood.baml
+C:\Users\Tien Nghi\Downloads\New folder\CashierSoft\CashierSoft\obj\Debug\MainWindow.baml
+C:\Users\Tien Nghi\Downloads\New folder\CashierSoft\CashierSoft\obj\Debug\PayConfirm.baml
+C:\Users\Tien Nghi\Downloads\New folder\CashierSoft\CashierSoft\obj\Debug\UpdateGood.baml
+C:\Users\Tien Nghi\Downloads\New folder\CashierSoft\CashierSoft\obj\Debug\UpdateQuantum.baml
+C:\Users\Tien Nghi\Downloads\New folder\CashierSoft\CashierSoft\obj\Debug\AddGood.g.cs
+C:\Users\Tien Nghi\Downloads\New folder\CashierSoft\CashierSoft\obj\Debug\MainWindow.g.cs
+C:\Users\Tien Nghi\Downloads\New folder\CashierSoft\CashierSoft\obj\Debug\PayConfirm.g.cs
+C:\Users\Tien Nghi\Downloads\New folder\CashierSoft\CashierSoft\obj\Debug\UpdateGood.g.cs
+C:\Users\Tien Nghi\Downloads\New folder\CashierSoft\CashierSoft\obj\Debug\UpdateQuantum.g.cs
+C:\Users\Tien Nghi\Downloads\New folder\CashierSoft\CashierSoft\obj\Debug\App.g.cs
+C:\Users\Tien Nghi\Downloads\New folder\CashierSoft\CashierSoft\obj\Debug\CashierSoft_Content.g.cs
+C:\Users\Tien Nghi\Downloads\New folder\CashierSoft\CashierSoft\obj\Debug\CashierSoft_MarkupCompile.cache
+C:\Users\Tien Nghi\Downloads\New folder\CashierSoft\CashierSoft\obj\Debug\CashierSoft.g.resources
+C:\Users\Tien Nghi\Downloads\New folder\CashierSoft\CashierSoft\obj\Debug\CashierSoft.Properties.Resources.resources
+C:\Users\Tien Nghi\Downloads\New folder\CashierSoft\CashierSoft\obj\Debug\CashierSoft.csproj.GenerateResource.Cache
+C:\Users\Tien Nghi\Downloads\cashiersoft\CashierSoft\CashierSoft\bin\Debug\CashierSoft.exe.config
+C:\Users\Tien Nghi\Downloads\cashiersoft\CashierSoft\CashierSoft\obj\Debug\CashierSoft.exe
+C:\Users\Tien Nghi\Downloads\cashiersoft\CashierSoft\CashierSoft\obj\Debug\CashierSoft.pdb
+C:\Users\Tien Nghi\Downloads\cashiersoft\CashierSoft\CashierSoft\bin\Debug\hclmvlnt.mp3
+C:\Users\Tien Nghi\Downloads\cashiersoft\CashierSoft\CashierSoft\bin\Debug\CashierSoft.exe
+C:\Users\Tien Nghi\Downloads\cashiersoft\CashierSoft\CashierSoft\bin\Debug\CashierSoft.pdb
+C:\Users\Tien Nghi\Downloads\cashiersoft\CashierSoft\CashierSoft\bin\Debug\DatabaseAdmin.exe
+C:\Users\Tien Nghi\Downloads\cashiersoft\CashierSoft\CashierSoft\bin\Debug\DatabaseAdmin.pdb
+C:\Users\Tien Nghi\Downloads\cashiersoft\CashierSoft\CashierSoft\obj\Debug\CashierSoft.csprojResolveAssemblyReference.cache
+C:\Users\Tien Nghi\Downloads\cashiersoft\CashierSoft\CashierSoft\obj\Debug\AddGood.baml
+C:\Users\Tien Nghi\Downloads\cashiersoft\CashierSoft\CashierSoft\obj\Debug\AnalyzeStatistically.baml
+C:\Users\Tien Nghi\Downloads\cashiersoft\CashierSoft\CashierSoft\obj\Debug\MainWindow.baml
+C:\Users\Tien Nghi\Downloads\cashiersoft\CashierSoft\CashierSoft\obj\Debug\PayConfirm.baml
+C:\Users\Tien Nghi\Downloads\cashiersoft\CashierSoft\CashierSoft\obj\Debug\Test.baml
+C:\Users\Tien Nghi\Downloads\cashiersoft\CashierSoft\CashierSoft\obj\Debug\UpdateGood.baml
+C:\Users\Tien Nghi\Downloads\cashiersoft\CashierSoft\CashierSoft\obj\Debug\UpdateQuantum.baml
+C:\Users\Tien Nghi\Downloads\cashiersoft\CashierSoft\CashierSoft\obj\Debug\AddGood.g.cs
+C:\Users\Tien Nghi\Downloads\cashiersoft\CashierSoft\CashierSoft\obj\Debug\AnalyzeStatistically.g.cs
+C:\Users\Tien Nghi\Downloads\cashiersoft\CashierSoft\CashierSoft\obj\Debug\MainWindow.g.cs
+C:\Users\Tien Nghi\Downloads\cashiersoft\CashierSoft\CashierSoft\obj\Debug\PayConfirm.g.cs
+C:\Users\Tien Nghi\Downloads\cashiersoft\CashierSoft\CashierSoft\obj\Debug\Test.g.cs
+C:\Users\Tien Nghi\Downloads\cashiersoft\CashierSoft\CashierSoft\obj\Debug\UpdateGood.g.cs
+C:\Users\Tien Nghi\Downloads\cashiersoft\CashierSoft\CashierSoft\obj\Debug\UpdateQuantum.g.cs
+C:\Users\Tien Nghi\Downloads\cashiersoft\CashierSoft\CashierSoft\obj\Debug\App.g.cs
+C:\Users\Tien Nghi\Downloads\cashiersoft\CashierSoft\CashierSoft\obj\Debug\CashierSoft_MarkupCompile.cache
+C:\Users\Tien Nghi\Downloads\cashiersoft\CashierSoft\CashierSoft\obj\Debug\CashierSoft.g.resources
+C:\Users\Tien Nghi\Downloads\cashiersoft\CashierSoft\CashierSoft\obj\Debug\CashierSoft.Properties.Resources.resources
+C:\Users\Tien Nghi\Downloads\cashiersoft\CashierSoft\CashierSoft\obj\Debug\CashierSoft.csproj.GenerateResource.Cache
+C:\Users\Tien Nghi\Downloads\cashiersoft\CashierSoft\CashierSoft\obj\Debug\GeneratedInternalTypeHelper.g.cs
+C:\Users\Tien Nghi\Downloads\cashiersoft\CashierSoft\CashierSoft\obj\Debug\CashierSoft_MarkupCompile.lref
+E:\Store\Phan Mem Tinh Tien\CashierSoft191016\CashierSoft\bin\Debug\CashierSoft.exe.config
+E:\Store\Phan Mem Tinh Tien\CashierSoft191016\CashierSoft\obj\Debug\CashierSoft.exe
+E:\Store\Phan Mem Tinh Tien\CashierSoft191016\CashierSoft\obj\Debug\CashierSoft.pdb
+E:\Store\Phan Mem Tinh Tien\CashierSoft191016\CashierSoft\obj\Debug\CashierSoft.csprojResolveAssemblyReference.cache
+E:\Store\Phan Mem Tinh Tien\CashierSoft191016\CashierSoft\obj\Debug\AddGood.baml
+E:\Store\Phan Mem Tinh Tien\CashierSoft191016\CashierSoft\obj\Debug\MainWindow.baml
+E:\Store\Phan Mem Tinh Tien\CashierSoft191016\CashierSoft\obj\Debug\PayConfirm.baml
+E:\Store\Phan Mem Tinh Tien\CashierSoft191016\CashierSoft\obj\Debug\StatisticalWindow.baml
+E:\Store\Phan Mem Tinh Tien\CashierSoft191016\CashierSoft\obj\Debug\Test.baml
+E:\Store\Phan Mem Tinh Tien\CashierSoft191016\CashierSoft\obj\Debug\UpdateGood.baml
+E:\Store\Phan Mem Tinh Tien\CashierSoft191016\CashierSoft\obj\Debug\UpdateQuantum.baml
+E:\Store\Phan Mem Tinh Tien\CashierSoft191016\CashierSoft\obj\Debug\AddGood.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoft191016\CashierSoft\obj\Debug\AnalyzeStatistically.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoft191016\CashierSoft\obj\Debug\MainWindow.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoft191016\CashierSoft\obj\Debug\PayConfirm.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoft191016\CashierSoft\obj\Debug\StatisticalWindow.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoft191016\CashierSoft\obj\Debug\Test.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoft191016\CashierSoft\obj\Debug\UpdateGood.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoft191016\CashierSoft\obj\Debug\UpdateQuantum.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoft191016\CashierSoft\obj\Debug\App.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoft191016\CashierSoft\obj\Debug\GeneratedInternalTypeHelper.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoft191016\CashierSoft\obj\Debug\CashierSoft_MarkupCompile.cache
+E:\Store\Phan Mem Tinh Tien\CashierSoft191016\CashierSoft\obj\Debug\CashierSoft_MarkupCompile.lref
+E:\Store\Phan Mem Tinh Tien\CashierSoft191016\CashierSoft\bin\Debug\hclmvlnt.mp3
+E:\Store\Phan Mem Tinh Tien\CashierSoft191016\CashierSoft\bin\Debug\CashierSoft.exe
+E:\Store\Phan Mem Tinh Tien\CashierSoft191016\CashierSoft\bin\Debug\CashierSoft.pdb
+E:\Store\Phan Mem Tinh Tien\CashierSoft191016\CashierSoft\bin\Debug\DatabaseAdmin.exe
+E:\Store\Phan Mem Tinh Tien\CashierSoft191016\CashierSoft\bin\Debug\DatabaseAdmin.pdb
+E:\Store\Phan Mem Tinh Tien\CashierSoft191016\CashierSoft\obj\Debug\AnalyzeStatistically.baml
+E:\Store\Phan Mem Tinh Tien\CashierSoft191016\CashierSoft\obj\Debug\CashierSoft.g.resources
+E:\Store\Phan Mem Tinh Tien\CashierSoft191016\CashierSoft\obj\Debug\CashierSoft.Properties.Resources.resources
+E:\Store\Phan Mem Tinh Tien\CashierSoft191016\CashierSoft\obj\Debug\CashierSoft.csproj.GenerateResource.Cache
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop191016\CashierSoft\bin\Debug\CashierSoft.exe.config
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop191016\CashierSoft\obj\Debug\CashierSoft.exe
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop191016\CashierSoft\obj\Debug\CashierSoft.pdb
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop191016\CashierSoft\bin\Debug\hclmvlnt.mp3
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop191016\CashierSoft\bin\Debug\CashierSoft.exe
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop191016\CashierSoft\bin\Debug\CashierSoft.pdb
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop191016\CashierSoft\bin\Debug\DatabaseAdmin.exe
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop191016\CashierSoft\bin\Debug\DatabaseAdmin.pdb
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop191016\CashierSoft\obj\Debug\CashierSoft.csprojResolveAssemblyReference.cache
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop191016\CashierSoft\obj\Debug\AddGood.baml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop191016\CashierSoft\obj\Debug\MainWindow.baml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop191016\CashierSoft\obj\Debug\PayConfirm.baml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop191016\CashierSoft\obj\Debug\StatisticalWindow.baml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop191016\CashierSoft\obj\Debug\Test.baml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop191016\CashierSoft\obj\Debug\UpdateGood.baml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop191016\CashierSoft\obj\Debug\UpdateQuantum.baml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop191016\CashierSoft\obj\Debug\AddGood.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop191016\CashierSoft\obj\Debug\AnalyzeStatistically.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop191016\CashierSoft\obj\Debug\MainWindow.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop191016\CashierSoft\obj\Debug\PayConfirm.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop191016\CashierSoft\obj\Debug\StatisticalWindow.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop191016\CashierSoft\obj\Debug\Test.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop191016\CashierSoft\obj\Debug\UpdateGood.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop191016\CashierSoft\obj\Debug\UpdateQuantum.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop191016\CashierSoft\obj\Debug\App.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop191016\CashierSoft\obj\Debug\GeneratedInternalTypeHelper.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop191016\CashierSoft\obj\Debug\CashierSoft_MarkupCompile.cache
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop191016\CashierSoft\obj\Debug\CashierSoft_MarkupCompile.lref
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop191016\CashierSoft\obj\Debug\AnalyzeStatistically.baml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop191016\CashierSoft\obj\Debug\CashierSoft.g.resources
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop191016\CashierSoft\obj\Debug\CashierSoft.Properties.Resources.resources
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop191016\CashierSoft\obj\Debug\CashierSoft.csproj.GenerateResource.Cache
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop15112016\CashierSoft\bin\Debug\CashierSoft.exe.config
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop15112016\CashierSoft\obj\Debug\CashierSoft.exe
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop15112016\CashierSoft\obj\Debug\CashierSoft.pdb
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop15112016\CashierSoft\bin\Debug\hclmvlnt.mp3
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop15112016\CashierSoft\bin\Debug\CashierSoft.exe
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop15112016\CashierSoft\bin\Debug\CashierSoft.pdb
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop15112016\CashierSoft\bin\Debug\DatabaseAdmin.exe
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop15112016\CashierSoft\bin\Debug\DatabaseAdmin.pdb
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop15112016\CashierSoft\obj\Debug\CashierSoft.csprojResolveAssemblyReference.cache
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop15112016\CashierSoft\obj\Debug\AddGood.baml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop15112016\CashierSoft\obj\Debug\MainWindow.baml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop15112016\CashierSoft\obj\Debug\PayConfirm.baml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop15112016\CashierSoft\obj\Debug\StatisticalWindow.baml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop15112016\CashierSoft\obj\Debug\Test.baml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop15112016\CashierSoft\obj\Debug\UpdateGood.baml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop15112016\CashierSoft\obj\Debug\UpdateQuantum.baml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop15112016\CashierSoft\obj\Debug\AddGood.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop15112016\CashierSoft\obj\Debug\AnalyzeStatistically.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop15112016\CashierSoft\obj\Debug\MainWindow.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop15112016\CashierSoft\obj\Debug\PayConfirm.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop15112016\CashierSoft\obj\Debug\StatisticalWindow.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop15112016\CashierSoft\obj\Debug\Test.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop15112016\CashierSoft\obj\Debug\UpdateGood.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop15112016\CashierSoft\obj\Debug\UpdateQuantum.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop15112016\CashierSoft\obj\Debug\App.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop15112016\CashierSoft\obj\Debug\GeneratedInternalTypeHelper.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop15112016\CashierSoft\obj\Debug\CashierSoft_MarkupCompile.cache
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop15112016\CashierSoft\obj\Debug\CashierSoft_MarkupCompile.lref
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop15112016\CashierSoft\obj\Debug\AnalyzeStatistically.baml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop15112016\CashierSoft\obj\Debug\CashierSoft.g.resources
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop15112016\CashierSoft\obj\Debug\CashierSoft.Properties.Resources.resources
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop15112016\CashierSoft\obj\Debug\CashierSoft.csproj.GenerateResource.Cache
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop15112016\CashierSoft\obj\Debug\PrintPriceTag.baml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop15112016\CashierSoft\obj\Debug\PrintPriceTag.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop17112016\CashierSoft\bin\Debug\CashierSoft.exe.config
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop17112016\CashierSoft\obj\Debug\CashierSoft.exe
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop17112016\CashierSoft\obj\Debug\CashierSoft.pdb
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop17112016\CashierSoft\obj\Debug\CashierSoft.csprojResolveAssemblyReference.cache
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop17112016\CashierSoft\obj\Debug\AddGood.baml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop17112016\CashierSoft\obj\Debug\MainWindow.baml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop17112016\CashierSoft\obj\Debug\PayConfirm.baml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop17112016\CashierSoft\obj\Debug\PrintPriceTag.baml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop17112016\CashierSoft\obj\Debug\StatisticalWindow.baml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop17112016\CashierSoft\obj\Debug\Test.baml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop17112016\CashierSoft\obj\Debug\UpdateGood.baml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop17112016\CashierSoft\obj\Debug\UpdateQuantum.baml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop17112016\CashierSoft\obj\Debug\AddGood.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop17112016\CashierSoft\obj\Debug\AnalyzeStatistically.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop17112016\CashierSoft\obj\Debug\MainWindow.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop17112016\CashierSoft\obj\Debug\PayConfirm.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop17112016\CashierSoft\obj\Debug\PrintPriceTag.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop17112016\CashierSoft\obj\Debug\StatisticalWindow.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop17112016\CashierSoft\obj\Debug\Test.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop17112016\CashierSoft\obj\Debug\UpdateGood.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop17112016\CashierSoft\obj\Debug\UpdateQuantum.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop17112016\CashierSoft\obj\Debug\App.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop17112016\CashierSoft\obj\Debug\GeneratedInternalTypeHelper.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop17112016\CashierSoft\obj\Debug\CashierSoft_MarkupCompile.cache
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop17112016\CashierSoft\obj\Debug\CashierSoft_MarkupCompile.lref
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop17112016\CashierSoft\bin\Debug\hclmvlnt.mp3
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop17112016\CashierSoft\bin\Debug\CashierSoft.exe
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop17112016\CashierSoft\bin\Debug\CashierSoft.pdb
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop17112016\CashierSoft\bin\Debug\DatabaseAdmin.exe
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop17112016\CashierSoft\bin\Debug\DatabaseAdmin.pdb
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop17112016\CashierSoft\obj\Debug\AnalyzeStatistically.baml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop17112016\CashierSoft\obj\Debug\CashierSoft.g.resources
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop17112016\CashierSoft\obj\Debug\CashierSoft.Properties.Resources.resources
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop17112016\CashierSoft\obj\Debug\CashierSoft.csproj.GenerateResource.Cache
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop23112016\CashierSoft\bin\Debug\CashierSoft.exe.config
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop23112016\CashierSoft\obj\Debug\CashierSoft.exe
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop23112016\CashierSoft\obj\Debug\CashierSoft.pdb
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop23112016\CashierSoft\bin\Debug\hclmvlnt.mp3
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop23112016\CashierSoft\bin\Debug\CashierSoft.exe
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop23112016\CashierSoft\bin\Debug\CashierSoft.pdb
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop23112016\CashierSoft\bin\Debug\DatabaseAdmin.exe
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop23112016\CashierSoft\bin\Debug\DatabaseAdmin.pdb
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop23112016\CashierSoft\obj\Debug\CashierSoft.csprojResolveAssemblyReference.cache
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop23112016\CashierSoft\obj\Debug\AddGood.baml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop23112016\CashierSoft\obj\Debug\MainWindow.baml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop23112016\CashierSoft\obj\Debug\PayConfirm.baml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop23112016\CashierSoft\obj\Debug\PrintPriceTag.baml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop23112016\CashierSoft\obj\Debug\StatisticalWindow.baml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop23112016\CashierSoft\obj\Debug\Test.baml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop23112016\CashierSoft\obj\Debug\UpdateGood.baml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop23112016\CashierSoft\obj\Debug\UpdateQuantum.baml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop23112016\CashierSoft\obj\Debug\AddGood.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop23112016\CashierSoft\obj\Debug\AnalyzeStatistically.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop23112016\CashierSoft\obj\Debug\MainWindow.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop23112016\CashierSoft\obj\Debug\PayConfirm.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop23112016\CashierSoft\obj\Debug\PrintPriceTag.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop23112016\CashierSoft\obj\Debug\StatisticalWindow.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop23112016\CashierSoft\obj\Debug\Test.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop23112016\CashierSoft\obj\Debug\UpdateGood.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop23112016\CashierSoft\obj\Debug\UpdateQuantum.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop23112016\CashierSoft\obj\Debug\App.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop23112016\CashierSoft\obj\Debug\GeneratedInternalTypeHelper.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop23112016\CashierSoft\obj\Debug\CashierSoft_MarkupCompile.cache
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop23112016\CashierSoft\obj\Debug\CashierSoft_MarkupCompile.lref
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop23112016\CashierSoft\obj\Debug\AnalyzeStatistically.baml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop23112016\CashierSoft\obj\Debug\CashierSoft.g.resources
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop23112016\CashierSoft\obj\Debug\CashierSoft.Properties.Resources.resources
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop23112016\CashierSoft\obj\Debug\CashierSoft.csproj.GenerateResource.Cache
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop23112016\CashierSoft\bin\Debug\Images\background.svg
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop23112016\CashierSoft\obj\Debug\Images\drawing.baml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop23112016\CashierSoft\bin\Debug\drawing.xaml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop23112016\CashierSoft\bin\Debug\bground1.xaml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop23112016\CashierSoft\bin\Debug\bground2.xaml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptop23112016\CashierSoft\bin\Debug\bground3.xaml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec032016\CashierSoft\bin\Debug\CashierSoft.exe.config
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec032016\CashierSoft\obj\Debug\CashierSoft.exe
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec032016\CashierSoft\obj\Debug\CashierSoft.pdb
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec032016\CashierSoft\obj\Debug\CashierSoft.csprojResolveAssemblyReference.cache
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec032016\CashierSoft\obj\Debug\AddGood.baml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec032016\CashierSoft\obj\Debug\MainWindow.baml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec032016\CashierSoft\obj\Debug\PayConfirm.baml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec032016\CashierSoft\obj\Debug\PrintPriceTag.baml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec032016\CashierSoft\obj\Debug\StatisticalWindow.baml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec032016\CashierSoft\obj\Debug\Test.baml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec032016\CashierSoft\obj\Debug\UpdateGood.baml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec032016\CashierSoft\obj\Debug\UpdateQuantum.baml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec032016\CashierSoft\obj\Debug\AddGood.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec032016\CashierSoft\obj\Debug\AnalyzeStatistically.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec032016\CashierSoft\obj\Debug\MainWindow.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec032016\CashierSoft\obj\Debug\PayConfirm.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec032016\CashierSoft\obj\Debug\PrintPriceTag.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec032016\CashierSoft\obj\Debug\StatisticalWindow.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec032016\CashierSoft\obj\Debug\Test.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec032016\CashierSoft\obj\Debug\UpdateGood.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec032016\CashierSoft\obj\Debug\UpdateQuantum.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec032016\CashierSoft\obj\Debug\App.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec032016\CashierSoft\obj\Debug\GeneratedInternalTypeHelper.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec032016\CashierSoft\obj\Debug\CashierSoft_MarkupCompile.cache
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec032016\CashierSoft\obj\Debug\CashierSoft_MarkupCompile.lref
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec032016\CashierSoft\bin\Debug\hclmvlnt.mp3
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec032016\CashierSoft\bin\Debug\bground1.xaml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec032016\CashierSoft\bin\Debug\bground2.xaml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec032016\CashierSoft\bin\Debug\bground3.xaml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec032016\CashierSoft\bin\Debug\CashierSoft.exe
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec032016\CashierSoft\bin\Debug\CashierSoft.pdb
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec032016\CashierSoft\bin\Debug\DatabaseAdmin.exe
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec032016\CashierSoft\bin\Debug\DatabaseAdmin.pdb
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec032016\CashierSoft\obj\Debug\AnalyzeStatistically.baml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec032016\CashierSoft\obj\Debug\CashierSoft.g.resources
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec032016\CashierSoft\obj\Debug\CashierSoft.Properties.Resources.resources
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec032016\CashierSoft\obj\Debug\CashierSoft.csproj.GenerateResource.Cache
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec032016\CashierSoft\bin\Debug\VerticalLine.xaml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec032016\CashierSoft\bin\Debug\StoreImage.xaml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec032016\CashierSoft\bin\Debug\bground2ver2.xaml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec212016\CashierSoft\bin\Debug\CashierSoft.exe.config
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec212016\CashierSoft\obj\Debug\CashierSoft.exe
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec212016\CashierSoft\obj\Debug\CashierSoft.pdb
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec212016\CashierSoft\bin\Debug\hclmvlnt.mp3
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec212016\CashierSoft\bin\Debug\bground1.xaml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec212016\CashierSoft\bin\Debug\bground2.xaml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec212016\CashierSoft\bin\Debug\bground3.xaml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec212016\CashierSoft\bin\Debug\bground2ver2.xaml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec212016\CashierSoft\bin\Debug\StoreImage.xaml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec212016\CashierSoft\bin\Debug\VerticalLine.xaml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec212016\CashierSoft\bin\Debug\CashierSoft.exe
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec212016\CashierSoft\bin\Debug\CashierSoft.pdb
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec212016\CashierSoft\bin\Debug\DatabaseAdmin.exe
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec212016\CashierSoft\bin\Debug\DatabaseAdmin.pdb
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec212016\CashierSoft\obj\Debug\CashierSoft.csprojResolveAssemblyReference.cache
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec212016\CashierSoft\obj\Debug\AddGood.baml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec212016\CashierSoft\obj\Debug\MainWindow.baml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec212016\CashierSoft\obj\Debug\PayConfirm.baml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec212016\CashierSoft\obj\Debug\PrintPriceTag.baml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec212016\CashierSoft\obj\Debug\StatisticalWindow.baml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec212016\CashierSoft\obj\Debug\Test.baml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec212016\CashierSoft\obj\Debug\UpdateGood.baml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec212016\CashierSoft\obj\Debug\UpdateQuantum.baml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec212016\CashierSoft\obj\Debug\AddGood.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec212016\CashierSoft\obj\Debug\AnalyzeStatistically.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec212016\CashierSoft\obj\Debug\MainWindow.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec212016\CashierSoft\obj\Debug\PayConfirm.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec212016\CashierSoft\obj\Debug\PrintPriceTag.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec212016\CashierSoft\obj\Debug\StatisticalWindow.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec212016\CashierSoft\obj\Debug\Test.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec212016\CashierSoft\obj\Debug\UpdateGood.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec212016\CashierSoft\obj\Debug\UpdateQuantum.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec212016\CashierSoft\obj\Debug\App.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec212016\CashierSoft\obj\Debug\GeneratedInternalTypeHelper.g.cs
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec212016\CashierSoft\obj\Debug\CashierSoft_MarkupCompile.cache
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec212016\CashierSoft\obj\Debug\CashierSoft_MarkupCompile.lref
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec212016\CashierSoft\obj\Debug\AnalyzeStatistically.baml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec212016\CashierSoft\obj\Debug\CashierSoft.g.resources
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec212016\CashierSoft\obj\Debug\CashierSoft.Properties.Resources.resources
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec212016\CashierSoft\obj\Debug\CashierSoft.csproj.GenerateResource.Cache
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec212016\CashierSoft\bin\Debug\bground2ver3.xaml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec212016\CashierSoft\bin\Debug\bground2ver4.xaml
+E:\Store\Phan Mem Tinh Tien\CashierSoftLaptopDec212016\CashierSoft\bin\Debug\bground2ver5.xaml
+D:\Another WorkSpace\CashierSoft\CashierSoftLaptopDec242016\CashierSoft\bin\Debug\CashierSoft.exe.config
+D:\Another WorkSpace\CashierSoft\CashierSoftLaptopDec242016\CashierSoft\obj\Debug\CashierSoft.exe
+D:\Another WorkSpace\CashierSoft\CashierSoftLaptopDec242016\CashierSoft\obj\Debug\CashierSoft.pdb
+D:\Another WorkSpace\CashierSoft\CashierSoftLaptopDec242016\CashierSoft\bin\Debug\hclmvlnt.mp3
+D:\Another WorkSpace\CashierSoft\CashierSoftLaptopDec242016\CashierSoft\bin\Debug\bground1.xaml
+D:\Another WorkSpace\CashierSoft\CashierSoftLaptopDec242016\CashierSoft\bin\Debug\bground2.xaml
+D:\Another WorkSpace\CashierSoft\CashierSoftLaptopDec242016\CashierSoft\bin\Debug\bground3.xaml
+D:\Another WorkSpace\CashierSoft\CashierSoftLaptopDec242016\CashierSoft\bin\Debug\bground2ver2.xaml
+D:\Another WorkSpace\CashierSoft\CashierSoftLaptopDec242016\CashierSoft\bin\Debug\bground2ver3.xaml
+D:\Another WorkSpace\CashierSoft\CashierSoftLaptopDec242016\CashierSoft\bin\Debug\bground2ver4.xaml
+D:\Another WorkSpace\CashierSoft\CashierSoftLaptopDec242016\CashierSoft\bin\Debug\bground2ver5.xaml
+D:\Another WorkSpace\CashierSoft\CashierSoftLaptopDec242016\CashierSoft\bin\Debug\StoreImage.xaml
+D:\Another WorkSpace\CashierSoft\CashierSoftLaptopDec242016\CashierSoft\bin\Debug\VerticalLine.xaml
+D:\Another WorkSpace\CashierSoft\CashierSoftLaptopDec242016\CashierSoft\bin\Debug\CashierSoft.exe
+D:\Another WorkSpace\CashierSoft\CashierSoftLaptopDec242016\CashierSoft\bin\Debug\CashierSoft.pdb
+D:\Another WorkSpace\CashierSoft\CashierSoftLaptopDec242016\CashierSoft\bin\Debug\DatabaseAdmin.exe
+D:\Another WorkSpace\CashierSoft\CashierSoftLaptopDec242016\CashierSoft\bin\Debug\DatabaseAdmin.pdb
+D:\Another WorkSpace\CashierSoft\CashierSoftLaptopDec242016\CashierSoft\obj\Debug\CashierSoft.csprojResolveAssemblyReference.cache
+D:\Another WorkSpace\CashierSoft\CashierSoftLaptopDec242016\CashierSoft\obj\Debug\AddGood.baml
+D:\Another WorkSpace\CashierSoft\CashierSoftLaptopDec242016\CashierSoft\obj\Debug\MainWindow.baml
+D:\Another WorkSpace\CashierSoft\CashierSoftLaptopDec242016\CashierSoft\obj\Debug\PayConfirm.baml
+D:\Another WorkSpace\CashierSoft\CashierSoftLaptopDec242016\CashierSoft\obj\Debug\PrintPriceTag.baml
+D:\Another WorkSpace\CashierSoft\CashierSoftLaptopDec242016\CashierSoft\obj\Debug\StatisticalWindow.baml
+D:\Another WorkSpace\CashierSoft\CashierSoftLaptopDec242016\CashierSoft\obj\Debug\Test.baml
+D:\Another WorkSpace\CashierSoft\CashierSoftLaptopDec242016\CashierSoft\obj\Debug\UpdateGood.baml
+D:\Another WorkSpace\CashierSoft\CashierSoftLaptopDec242016\CashierSoft\obj\Debug\UpdateQuantum.baml
+D:\Another WorkSpace\CashierSoft\CashierSoftLaptopDec242016\CashierSoft\obj\Debug\AddGood.g.cs
+D:\Another WorkSpace\CashierSoft\CashierSoftLaptopDec242016\CashierSoft\obj\Debug\AnalyzeStatistically.g.cs
+D:\Another WorkSpace\CashierSoft\CashierSoftLaptopDec242016\CashierSoft\obj\Debug\MainWindow.g.cs
+D:\Another WorkSpace\CashierSoft\CashierSoftLaptopDec242016\CashierSoft\obj\Debug\PayConfirm.g.cs
+D:\Another WorkSpace\CashierSoft\CashierSoftLaptopDec242016\CashierSoft\obj\Debug\PrintPriceTag.g.cs
+D:\Another WorkSpace\CashierSoft\CashierSoftLaptopDec242016\CashierSoft\obj\Debug\StatisticalWindow.g.cs
+D:\Another WorkSpace\CashierSoft\CashierSoftLaptopDec242016\CashierSoft\obj\Debug\Test.g.cs
+D:\Another WorkSpace\CashierSoft\CashierSoftLaptopDec242016\CashierSoft\obj\Debug\UpdateGood.g.cs
+D:\Another WorkSpace\CashierSoft\CashierSoftLaptopDec242016\CashierSoft\obj\Debug\UpdateQuantum.g.cs
+D:\Another WorkSpace\CashierSoft\CashierSoftLaptopDec242016\CashierSoft\obj\Debug\App.g.cs
+D:\Another WorkSpace\CashierSoft\CashierSoftLaptopDec242016\CashierSoft\obj\Debug\GeneratedInternalTypeHelper.g.cs
+D:\Another WorkSpace\CashierSoft\CashierSoftLaptopDec242016\CashierSoft\obj\Debug\CashierSoft_MarkupCompile.cache
+D:\Another WorkSpace\CashierSoft\CashierSoftLaptopDec242016\CashierSoft\obj\Debug\CashierSoft_MarkupCompile.lref
+D:\Another WorkSpace\CashierSoft\CashierSoftLaptopDec242016\CashierSoft\obj\Debug\AnalyzeStatistically.baml
+D:\Another WorkSpace\CashierSoft\CashierSoftLaptopDec242016\CashierSoft\obj\Debug\CashierSoft.g.resources
+D:\Another WorkSpace\CashierSoft\CashierSoftLaptopDec242016\CashierSoft\obj\Debug\CashierSoft.Properties.Resources.resources
+D:\Another WorkSpace\CashierSoft\CashierSoftLaptopDec242016\CashierSoft\obj\Debug\CashierSoft.csproj.GenerateResource.Cache
