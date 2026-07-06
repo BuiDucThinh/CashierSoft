@@ -71,5 +71,5 @@ Cơ sở dữ liệu `Store` gồm 2 bảng chính:
 
 ## Ghi chú
 
-- Đây là dự án cá nhân, được phát triển nhằm mục đích học tập và thực hành về WPF, LINQ to SQL.
+- Đây là dự án cá nhân, được phát triển nhằm mục đích vận hành thực tế.
 - Giao diện và một số thông báo trong ứng dụng sử dụng tiếng Việt.
